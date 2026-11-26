@@ -1,0 +1,29 @@
+# Gradle and Kotlin
+*.iml
+.gradle
+.kotlin/
+/build
+**/build/
+!app/src/**/java/**/core/build/
+!app/src/**/java/**/core/build/*.kt
+local.properties
+local.dev.properties
+captures
+.externalNativeBuild
+.cxx
+
+# IDEs and systems
+.idea
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Signing keys (release keys stay outside Git)
+*.jks
+*.keystore
+
+# Local tools, logs and secrets
+sentry.properties
+.mcp.json
+logs/
+CLAUDE.md
