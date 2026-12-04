@@ -329,8 +329,6 @@
     <string name="theme_color_ocean">Oceánová</string>
     <string name="theme_color_violet">Fialová</string>
     <string name="theme_color_emerald">Smaragdová</string>
-    <string name="theme_color_amber">Jantarová</string>
-    <string name="theme_color_rose">Růžová</string>
     <string name="theme_color_white">Bílá</string>
     <string name="appearance_amoled_mode">AMOLED režim</string>
     <string name="appearance_amoled_mode_subtitle">Použít čistě černou pro pozadí aplikace</string>

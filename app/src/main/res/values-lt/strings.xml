@@ -1159,17 +1159,10 @@
     <string name="tmdb_entity_empty_subtitle">TMDB šiuo metu neturi šį pasirinkimą atitinkančio turinio, kurį būtų galima naršyti.</string>
     <string name="appearance_color_theme">Spalvų tema</string>
     <string name="appearance_color_theme_subtitle">Pasirinkite visoje programoje naudojamą akcento spalvą</string>
-    <string name="theme_color_gold">Aukso</string>
-    <string name="theme_color_jade">Nefrito</string>
-    <string name="theme_color_rose_gold">Rožinio aukso</string>
-    <string name="theme_color_arctic_blue">Arkties mėlyna</string>
-    <string name="theme_color_graphite">Grafito</string>
     <string name="theme_color_crimson">Tamsiai raudona</string>
     <string name="theme_color_ocean">Vandenyno</string>
     <string name="theme_color_violet">Violetinė</string>
     <string name="theme_color_emerald">Smaragdo</string>
-    <string name="theme_color_amber">Gintaro</string>
-    <string name="theme_color_rose">Rožinė</string>
     <string name="theme_color_white">Balta</string>
     <string name="theme_color_custom">Pasirinktinė</string>
     <string name="custom_theme_title">Jūsų pasirinktas gradientas</string>

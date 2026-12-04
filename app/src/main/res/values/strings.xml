@@ -327,17 +327,11 @@
     <string name="appearance_subtitle">Choose your color theme, font and language</string>
     <string name="appearance_color_theme">Color Theme</string>
     <string name="appearance_color_theme_subtitle">Pick the accent color used across the app</string>
-    <string name="theme_color_gold">Gold</string>
-    <string name="theme_color_jade">Jade</string>
-    <string name="theme_color_rose_gold">Rose Gold</string>
-    <string name="theme_color_arctic_blue">Arctic Blue</string>
-    <string name="theme_color_graphite">Graphite</string>
     <string name="theme_color_crimson">Crimson</string>
     <string name="theme_color_ocean">Ocean</string>
     <string name="theme_color_violet">Violet</string>
     <string name="theme_color_emerald">Emerald</string>
-    <string name="theme_color_amber">Amber</string>
-    <string name="theme_color_rose">Rose</string>
+    <string name="theme_color_morivia" translatable="false">Morivia</string>
     <string name="theme_color_white">White</string>
     <string name="theme_color_custom">Custom</string>
     <string name="custom_theme_title">Your custom gradient</string>

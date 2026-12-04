@@ -319,8 +319,6 @@
     <string name="theme_color_ocean">கடல் நீலம்</string>
     <string name="theme_color_violet">ஊதா</string>
     <string name="theme_color_emerald">மரகதம்</string>
-    <string name="theme_color_amber">செம்மஞ்சள்</string>
-    <string name="theme_color_rose">ரோஜா</string>
     <string name="theme_color_white">வெள்ளை</string>
     <string name="appearance_amoled_mode">அமோலெட் நிலை</string>
     <string name="appearance_amoled_mode_subtitle">செயலி பின்னணிக்கு முழுக் கருப்பை பயன்படுத்து</string>

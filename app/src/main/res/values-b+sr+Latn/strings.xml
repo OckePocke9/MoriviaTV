@@ -328,17 +328,10 @@
     <string name="appearance_subtitle">Izaberite temu boja, font i jezik</string>
     <string name="appearance_color_theme">Tema boja</string>
     <string name="appearance_color_theme_subtitle">Izaberite akcentnu boju koja se koristi u aplikaciji</string>
-    <string name="theme_color_gold">Zlatna</string>
-    <string name="theme_color_jade">Žad</string>
-    <string name="theme_color_rose_gold">Roze zlato</string>
-    <string name="theme_color_arctic_blue">Arktičko plava</string>
-    <string name="theme_color_graphite">Grafitna</string>
     <string name="theme_color_crimson">Grimizna</string>
     <string name="theme_color_ocean">Okean</string>
     <string name="theme_color_violet">Ljubičasta</string>
     <string name="theme_color_emerald">Smaragdna</string>
-    <string name="theme_color_amber">Ćilibar</string>
-    <string name="theme_color_rose">Ružičasta</string>
     <string name="theme_color_white">Bela</string>
     <string name="theme_color_custom">Prilagođeno</string>
     <string name="custom_theme_title">Vaš prilagođeni gradient</string>

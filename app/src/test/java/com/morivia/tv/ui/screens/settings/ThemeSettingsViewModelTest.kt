@@ -21,7 +21,6 @@ import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runCurrent
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -32,7 +31,6 @@ class ThemeSettingsViewModelTest {
     val mainDispatcher = MainDispatcherRule()
 
     private val gradient = CustomThemeColors(0x112233, 0x445566, 0x778899)
-    private val solid = CustomThemeColors.solid(0x445566)
     private val selection = MutableStateFlow(ThemeSelection(AppTheme.CUSTOM, gradient))
     private val access = MutableStateFlow(MemberAccess.None)
     private val store = mockk<ThemeDataStore> {
@@ -47,25 +45,27 @@ class ThemeSettingsViewModelTest {
     }
 
     @Test
-    fun nonMembersSeeAndSaveOnlySingleColorCustomThemes() = runTest {
+    fun everyoneSeesAndSavesGradientCustomThemes() = runTest {
         val viewModel = createViewModel()
         runCurrent()
 
         assertTrue(AppTheme.CUSTOM in viewModel.uiState.value.availableThemes)
         assertEquals(AppTheme.CUSTOM, viewModel.uiState.value.selectedTheme)
-        assertEquals(solid, viewModel.uiState.value.customThemeColors)
-        assertFalse(viewModel.uiState.value.customThemeGradientEnabled)
+        assertEquals(gradient, viewModel.uiState.value.customThemeColors)
+        assertTrue(viewModel.uiState.value.customThemeGradientEnabled)
 
         viewModel.onEvent(ThemeSettingsEvent.SaveCustomTheme(gradient))
         runCurrent()
 
-        coVerify(exactly = 1) { store.setCustomTheme(solid) }
-        assertEquals(ThemeSelection(AppTheme.CUSTOM, solid), selection.value)
+        coVerify(exactly = 1) { store.setCustomTheme(gradient) }
+        assertEquals(ThemeSelection(AppTheme.CUSTOM, gradient), selection.value)
     }
 
     @Test
-    fun bothMemberTiersCanSaveAllGradientStops() = runTest {
+    fun membershipChangesDoNotChangeTheCustomTheme() = runTest {
         val viewModel = createViewModel()
+        runCurrent()
+        val availableThemes = viewModel.uiState.value.availableThemes
 
         MemberTier.entries.forEach { tier ->
             access.value = MemberAccess.preview(tier)
@@ -73,62 +73,9 @@ class ThemeSettingsViewModelTest {
 
             assertTrue(viewModel.uiState.value.customThemeGradientEnabled)
             assertEquals(gradient, viewModel.uiState.value.customThemeColors)
-            viewModel.onEvent(ThemeSettingsEvent.SaveCustomTheme(gradient))
-            runCurrent()
+            assertEquals(availableThemes, viewModel.uiState.value.availableThemes)
         }
-
-        coVerify(exactly = MemberTier.entries.size) { store.setCustomTheme(gradient) }
-    }
-
-    @Test
-    fun membershipLossKeepsSavedGradientForRenewal() = runTest {
-        access.value = MemberAccess.preview(MemberTier.SUPPORTER)
-        val viewModel = createViewModel()
-        runCurrent()
-
-        access.value = MemberAccess.None
-        runCurrent()
-
-        assertEquals(AppTheme.CUSTOM, viewModel.uiState.value.selectedTheme)
-        assertEquals(solid, viewModel.uiState.value.customThemeColors)
-        assertFalse(viewModel.uiState.value.customThemeGradientEnabled)
-        assertEquals(gradient, selection.value.customColors)
-
-        access.value = MemberAccess.preview(MemberTier.SUPPORTER_PLUS)
-        runCurrent()
-
-        assertEquals(gradient, viewModel.uiState.value.customThemeColors)
-        assertTrue(viewModel.uiState.value.customThemeGradientEnabled)
         coVerify(exactly = 0) { store.setCustomTheme(any()) }
-    }
-
-    @Test
-    fun membershipLossBeforeSaveConvertsTheOldEditorDraftToOneColor() = runTest {
-        access.value = MemberAccess.preview(MemberTier.SUPPORTER)
-        val viewModel = createViewModel()
-        runCurrent()
-
-        access.value = MemberAccess.None
-        viewModel.onEvent(ThemeSettingsEvent.SaveCustomTheme(gradient))
-        runCurrent()
-
-        coVerify(exactly = 1) { store.setCustomTheme(solid) }
-        coVerify(exactly = 0) { store.setCustomTheme(gradient) }
-    }
-
-    @Test
-    fun membershipChangesUpdateEditorModeEvenWhenColorsAndEntitlementsStayTheSame() = runTest {
-        selection.value = ThemeSelection(AppTheme.CUSTOM, solid)
-        val viewModel = createViewModel()
-        runCurrent()
-        val availableThemes = viewModel.uiState.value.availableThemes
-
-        access.value = MemberAccess(tier = MemberTier.SUPPORTER)
-        runCurrent()
-
-        assertTrue(viewModel.uiState.value.customThemeGradientEnabled)
-        assertEquals(availableThemes, viewModel.uiState.value.availableThemes)
-        assertEquals(solid, viewModel.uiState.value.customThemeColors)
     }
 
     private fun createViewModel(): ThemeSettingsViewModel {

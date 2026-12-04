@@ -335,8 +335,6 @@
     <string name="theme_color_ocean">Ozeanblau</string>
     <string name="theme_color_violet">Violett</string>
     <string name="theme_color_emerald">Smaragd</string>
-    <string name="theme_color_amber">Bernstein</string>
-    <string name="theme_color_rose">Rose</string>
     <string name="theme_color_white">Weiß</string>
     <string name="appearance_amoled_mode">AMOLED Modus</string>
     <string name="appearance_amoled_mode_subtitle">Reines Schwarz für App-Hintergründe verwenden</string>

@@ -100,7 +100,7 @@ private fun ThemeEditorPreviewFrame(
     width: Dp,
     content: @Composable ColumnScope.() -> Unit
 ) {
-    MoriviaTheme(appTheme = AppTheme.ROSE_GOLD) {
+    MoriviaTheme(appTheme = AppTheme.MORIVIA) {
         CompositionLocalProvider(LocalMoriviaFocusRingStyle provides createFocusRingStyle(ThemeColors.White)) {
             Box(
                 Modifier.fillMaxSize().background(MoriviaTheme.colors.Background),

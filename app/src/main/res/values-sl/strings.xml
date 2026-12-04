@@ -309,8 +309,6 @@
     <string name="theme_color_ocean">Oceanska</string>
     <string name="theme_color_violet">Vijolična</string>
     <string name="theme_color_emerald">Smaragdna</string>
-    <string name="theme_color_amber">Jantarna</string>
-    <string name="theme_color_rose">Rožnata</string>
     <string name="theme_color_white">Bela</string>
     <string name="appearance_amoled_mode">Način AMOLED</string>
     <string name="appearance_amoled_mode_subtitle">Uporabi čisto črno za ozadja aplikacije</string>

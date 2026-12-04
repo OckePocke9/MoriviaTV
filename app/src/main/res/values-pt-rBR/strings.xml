@@ -327,17 +327,10 @@
     <string name="appearance_subtitle">Escolha seu tema de cores, fonte e idioma</string>
     <string name="appearance_color_theme">Tema de Cores</string>
     <string name="appearance_color_theme_subtitle">Escolha a cor de destaque usada no aplicativo</string>
-    <string name="theme_color_gold">Dourado</string>
-    <string name="theme_color_jade">Jade</string>
-    <string name="theme_color_rose_gold">Ouro Rosa</string>
-    <string name="theme_color_arctic_blue">Azul Ártico</string>
-    <string name="theme_color_graphite">Grafite</string>
     <string name="theme_color_crimson">Carmesim</string>
     <string name="theme_color_ocean">Oceano</string>
     <string name="theme_color_violet">Violeta</string>
     <string name="theme_color_emerald">Esmeralda</string>
-    <string name="theme_color_amber">Âmbar</string>
-    <string name="theme_color_rose">Rosa</string>
     <string name="theme_color_white">Branco</string>
     <string name="theme_color_custom">Personalizado</string>
     <string name="custom_theme_title">Seu degradê personalizado</string>

@@ -340,8 +340,6 @@
     <string name="theme_color_ocean">Oceán</string>
     <string name="theme_color_violet">Fialová</string>
     <string name="theme_color_emerald">Smaragdová</string>
-    <string name="theme_color_amber">Jantárová</string>
-    <string name="theme_color_rose">Ružová</string>
     <string name="theme_color_white">Biela</string>
     <string name="appearance_amoled_mode">Režim AMOLED</string>
     <string name="appearance_amoled_mode_subtitle">Použiť čistú čiernu pre pozadie aplikácie</string>
@@ -2920,11 +2918,6 @@
     <string name="collections_editor_tmdb_without_watch_providers">Vylúčené ID poskytovateľov obsahu</string>
     <string name="collections_editor_tmdb_without_watch_providers_helper">Vylúčiť tituly dostupné od týchto čísel poskytovateľov TMDB vo vybranom regióne.</string>
     <string name="collections_editor_tmdb_without_watch_providers_placeholder">8|337|350</string>
-    <string name="theme_color_gold">Zlatá</string>
-    <string name="theme_color_jade">Nefritová</string>
-    <string name="theme_color_rose_gold">Ružové zlato</string>
-    <string name="theme_color_arctic_blue">Arktická</string>
-    <string name="theme_color_graphite">Grafitová</string>
     <string name="about_update_banner_title">Banner automatickej aktualizácie</string>
     <string name="about_update_banner_subtitle">Zobraziť banner, keď je k dispozícii nová verzia</string>
     <string name="support_nuvio_name">Podporiť Nuvio</string>

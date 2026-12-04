@@ -4,6 +4,22 @@ import androidx.compose.ui.graphics.Color
 
 object MoriviaPrimitives {
     val transparent = Color.Transparent
+
+    // Morivia brand, sampled from the logo mark's violet-to-cyan gradient.
+    val moriviaViolet = Color(0xFF922DFA)
+    val moriviaIndigo = Color(0xFF6E6AFF)
+    val moriviaAzure = Color(0xFF1674FA)
+    val moriviaCyan = Color(0xFF06C8F5)
+    val moriviaVioletLight = Color(0xFFB98BFF)
+    val moriviaCyanLight = Color(0xFF7FE6FF)
+    // Design guess: blue-black surfaces that let the brand gradient glow.
+    val moriviaNight950 = Color(0xFF07080F)
+    val moriviaNight900 = Color(0xFF0E1019)
+    val moriviaNight875 = Color(0xFF12141F)
+    val moriviaNight850 = Color(0xFF161926)
+    val moriviaNight825 = Color(0xFF191C2B)
+    val moriviaNight800 = Color(0xFF20243A)
+    val moriviaFocusBackground = Color(0xFF231C47)
     val black = Color(0xFF000000)
     val white = Color(0xFFFFFFFF)
     val neutral950 = Color(0xFF0D0D0D)

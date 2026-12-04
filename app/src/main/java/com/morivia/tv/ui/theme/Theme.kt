@@ -24,38 +24,38 @@ data class MoriviaExtendedColors(
 )
 
 val LocalMoriviaColors = staticCompositionLocalOf {
-    MoriviaColorScheme(ThemeColors.Ocean)
+    MoriviaColorScheme(ThemeColors.Morivia)
 }
 
 val LocalMoriviaExtendedColors = staticCompositionLocalOf {
     MoriviaExtendedColors(
-        backgroundElevated = Color(0xFF1A1A1A),
-        backgroundCard = Color(0xFF242424),
-        textSecondary = Color(0xFFB3B3B3),
-        textTertiary = Color(0xFF808080),
-        focusRing = ThemeColors.Ocean.focusRing,
-        focusBackground = ThemeColors.Ocean.focusBackground,
-        rating = Color(0xFFFFD700)
+        backgroundElevated = ThemeColors.Morivia.backgroundElevated,
+        backgroundCard = ThemeColors.Morivia.backgroundCard,
+        textSecondary = MoriviaPrimitives.neutral400,
+        textTertiary = MoriviaPrimitives.neutral600,
+        focusRing = ThemeColors.Morivia.focusRing,
+        focusBackground = ThemeColors.Morivia.focusBackground,
+        rating = MoriviaPrimitives.rating
     )
 }
 
 val LocalMoriviaTextStyles = staticCompositionLocalOf { MoriviaTextStyles }
 
-val LocalAppTheme = staticCompositionLocalOf { AppTheme.WHITE }
+val LocalAppTheme = staticCompositionLocalOf { AppTheme.Default }
 
-val LocalThemePalette = staticCompositionLocalOf { ThemeColors.White }
+val LocalThemePalette = staticCompositionLocalOf { ThemeColors.Morivia }
 
 val LocalSettingsUiStyle = staticCompositionLocalOf { SettingsUiStyle.CLASSIC }
 
 val LocalMoriviaFocusRingStyle = staticCompositionLocalOf {
-    createFocusRingStyle(ThemeColors.Ocean)
+    createFocusRingStyle(ThemeColors.Morivia)
 }
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 fun MoriviaTheme(
-    appTheme: AppTheme = AppTheme.WHITE,
-    appFont: AppFont = AppFont.INTER,
+    appTheme: AppTheme = AppTheme.Default,
+    appFont: AppFont = AppFont.Default,
     amoledMode: Boolean = false,
     amoledSurfacesMode: Boolean = false,
     settingsUiStyle: SettingsUiStyle = SettingsUiStyle.CLASSIC,

@@ -27,6 +27,34 @@ data class ThemeColorPalette(
 )
 
 object ThemeColors {
+    /** Morivia's signature theme: the logo gradient on blue-black surfaces. */
+    val Morivia = ThemeColorPalette(
+        secondary = MoriviaPrimitives.moriviaIndigo,
+        secondaryVariant = MoriviaPrimitives.moriviaViolet,
+        accentGradient = listOf(
+            MoriviaPrimitives.moriviaViolet,
+            MoriviaPrimitives.moriviaIndigo,
+            MoriviaPrimitives.moriviaCyan
+        ),
+        focusRing = MoriviaPrimitives.moriviaCyanLight,
+        focusRingGradient = listOf(
+            MoriviaPrimitives.moriviaVioletLight,
+            MoriviaPrimitives.moriviaCyanLight
+        ),
+        focusBackground = MoriviaPrimitives.moriviaFocusBackground,
+        background = MoriviaPrimitives.moriviaNight950,
+        backgroundElevated = MoriviaPrimitives.moriviaNight900,
+        backgroundCard = MoriviaPrimitives.moriviaNight825,
+        surface = MoriviaPrimitives.moriviaNight875,
+        surfaceVariant = MoriviaPrimitives.moriviaNight800,
+        panel = MoriviaPrimitives.moriviaNight900,
+        overlay = Color(0xD907080F),
+        field = MoriviaPrimitives.moriviaNight850,
+        menu = MoriviaPrimitives.moriviaNight875,
+        modal = MoriviaPrimitives.moriviaNight900,
+        playerOverlay = Color(0xCC07080F)
+    )
+
     val Crimson = ThemeColorPalette(
         secondary = MoriviaPrimitives.red500,
         secondaryVariant = MoriviaPrimitives.red600,
@@ -63,23 +91,7 @@ object ThemeColors {
         backgroundCard = Color(0xFF1A241A)
     )
 
-    val Amber = ThemeColorPalette(
-        secondary = MoriviaPrimitives.amber500,
-        secondaryVariant = MoriviaPrimitives.amber700,
-        focusRing = MoriviaPrimitives.amber300,
-        focusBackground = Color(0xFF3D2D1A),
-        background = Color(0xFF0F0D0D),
-        backgroundElevated = Color(0xFF1E1A1A),
-        backgroundCard = Color(0xFF24201A)
-    )
 
-    val Rose = ThemeColorPalette(
-        secondary = MoriviaPrimitives.rose500,
-        secondaryVariant = MoriviaPrimitives.rose700,
-        focusRing = MoriviaPrimitives.rose300,
-        focusBackground = Color(0xFF3D1A2D),
-        backgroundCard = Color(0xFF241A1F)
-    )
 
     val White = ThemeColorPalette(
         secondary = MoriviaPrimitives.neutral100,
@@ -96,18 +108,12 @@ object ThemeColors {
         customColors: CustomThemeColors = CustomThemeColors.Default
     ): ThemeColorPalette {
         return when (theme) {
+            AppTheme.MORIVIA -> Morivia
             AppTheme.CUSTOM -> customColors.toColorPalette()
-            AppTheme.GOLD -> SupporterThemeColors.Gold
-            AppTheme.JADE -> SupporterThemeColors.Jade
-            AppTheme.ROSE_GOLD -> SupporterThemeColors.RoseGold
-            AppTheme.ARCTIC_BLUE -> SupporterThemeColors.ArcticBlue
-            AppTheme.GRAPHITE -> SupporterThemeColors.Graphite
-            AppTheme.CRIMSON -> Crimson
             AppTheme.OCEAN -> Ocean
             AppTheme.VIOLET -> Violet
             AppTheme.EMERALD -> Emerald
-            AppTheme.AMBER -> Amber
-            AppTheme.ROSE -> Rose
+            AppTheme.CRIMSON -> Crimson
             AppTheme.WHITE -> White
         }
     }

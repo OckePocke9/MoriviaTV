@@ -122,7 +122,7 @@ class ProfileSelectionViewModel @Inject constructor(
                     combine(
                         profileList.map { profile ->
                             themeDataStore.observeThemeForProfile(profile.id)
-                                .map { theme -> profile.id to (theme ?: com.morivia.tv.domain.model.AppTheme.WHITE) }
+                                .map { theme -> profile.id to (theme ?: com.morivia.tv.domain.model.AppTheme.Default) }
                         }
                     ) { entries -> entries.toMap() }
                 }

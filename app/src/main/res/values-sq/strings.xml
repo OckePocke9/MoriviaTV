@@ -312,17 +312,10 @@
     <string name="appearance_subtitle">Zgjidh temën e ngjyrave, fontin dhe gjuhën</string>
     <string name="appearance_color_theme">Tema e ngjyrave</string>
     <string name="appearance_color_theme_subtitle">Zgjidh ngjyrën e theksit që përdoret në të gjithë aplikacionin</string>
-    <string name="theme_color_gold">Ari</string>
-    <string name="theme_color_jade">Jade</string>
-    <string name="theme_color_rose_gold">Ari rozë</string>
-    <string name="theme_color_arctic_blue">Blu arktike</string>
-    <string name="theme_color_graphite">Grafit</string>
     <string name="theme_color_crimson">E kuqe e mbyllur</string>
     <string name="theme_color_ocean">Oqean</string>
     <string name="theme_color_violet">Vjollcë</string>
     <string name="theme_color_emerald">Smerald</string>
-    <string name="theme_color_amber">Qelibar</string>
-    <string name="theme_color_rose">Rozë</string>
     <string name="theme_color_white">E bardhë</string>
     <string name="appearance_amoled_mode">Modaliteti AMOLED</string>
     <string name="appearance_amoled_mode_subtitle">Përdor të zezë të pastër për sfondet e aplikacionit</string>

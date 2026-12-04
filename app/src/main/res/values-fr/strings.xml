@@ -327,17 +327,10 @@
     <string name="appearance_subtitle">Choisissez votre thème de couleurs, votre police et votre langue</string>
     <string name="appearance_color_theme">Thème de couleurs</string>
     <string name="appearance_color_theme_subtitle">Choisissez la couleur d’accentuation utilisée dans toute l’application</string>
-    <string name="theme_color_gold">Or</string>
-    <string name="theme_color_jade">Jade</string>
-    <string name="theme_color_rose_gold">Or rose</string>
-    <string name="theme_color_arctic_blue">Bleu arctique</string>
-    <string name="theme_color_graphite">Graphite</string>
     <string name="theme_color_crimson">Cramoisi</string>
     <string name="theme_color_ocean">Océan</string>
     <string name="theme_color_violet">Violet</string>
     <string name="theme_color_emerald">Émeraude</string>
-    <string name="theme_color_amber">Ambre</string>
-    <string name="theme_color_rose">Rose</string>
     <string name="theme_color_white">Blanc</string>
     <string name="theme_color_custom">Personnalisé</string>
     <string name="custom_theme_title">Votre dégradé personnalisé</string>

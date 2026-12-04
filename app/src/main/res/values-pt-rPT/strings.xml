@@ -327,17 +327,10 @@
     <string name="appearance_subtitle">Escolhe o tema de cores, o tipo de letra e o idioma</string>
     <string name="appearance_color_theme">Tema de cores</string>
     <string name="appearance_color_theme_subtitle">Escolhe a cor de destaque usada em toda a aplicação</string>
-    <string name="theme_color_gold">Dourado</string>
-    <string name="theme_color_jade">Jade</string>
-    <string name="theme_color_rose_gold">Ouro rosa</string>
-    <string name="theme_color_arctic_blue">Azul ártico</string>
-    <string name="theme_color_graphite">Grafite</string>
     <string name="theme_color_crimson">Carmesim</string>
     <string name="theme_color_ocean">Oceano</string>
     <string name="theme_color_violet">Violeta</string>
     <string name="theme_color_emerald">Esmeralda</string>
-    <string name="theme_color_amber">Âmbar</string>
-    <string name="theme_color_rose">Rosa</string>
     <string name="theme_color_white">Branco</string>
     <string name="theme_color_custom">Personalizado</string>
     <string name="custom_theme_title">O teu gradiente personalizado</string>

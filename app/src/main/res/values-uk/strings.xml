@@ -328,8 +328,6 @@
     <string name="theme_color_ocean">Океан</string>
     <string name="theme_color_violet">Фіолетовий</string>
     <string name="theme_color_emerald">Смарагдовий</string>
-    <string name="theme_color_amber">Бурштиновий</string>
-    <string name="theme_color_rose">Рожевий</string>
     <string name="theme_color_white">Білий</string>
     <string name="appearance_amoled_mode">Режим AMOLED</string>
     <string name="appearance_amoled_mode_subtitle">Використовувати чисто чорний фон у застосунку</string>

@@ -323,8 +323,6 @@
     <string name="theme_color_ocean">Ocean</string>
     <string name="theme_color_violet">Violet</string>
     <string name="theme_color_emerald">Emerald</string>
-    <string name="theme_color_amber">Amber</string>
-    <string name="theme_color_rose">Rose</string>
     <string name="theme_color_white">Hvid</string>
     <string name="appearance_amoled_mode">AMOLED-tilstand</string>
     <string name="appearance_amoled_mode_subtitle">Brug rent sort til app-baggrunde</string>

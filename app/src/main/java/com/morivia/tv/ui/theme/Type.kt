@@ -4,12 +4,28 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontVariation
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Typography
 import com.morivia.tv.R
 import com.morivia.tv.domain.model.AppFont
+
+/** Morivia's own typeface (Manrope, SIL Open Font License, see licenses/Manrope-OFL.txt). */
+val ManropeFamily = FontFamily(
+    manropeWeight(FontWeight.Normal),
+    manropeWeight(FontWeight.Medium),
+    manropeWeight(FontWeight.SemiBold),
+    manropeWeight(FontWeight.Bold),
+    manropeWeight(FontWeight.ExtraBold)
+)
+
+private fun manropeWeight(weight: FontWeight) = Font(
+    resId = R.font.manrope_variable,
+    weight = weight,
+    variationSettings = FontVariation.Settings(FontVariation.weight(weight.weight))
+)
 
 val DMSansFamily = FontFamily(
     Font(R.font.dm_sans_variable, FontWeight.Normal),
@@ -33,6 +49,7 @@ val OpenSansFamily = FontFamily(
 )
 
 fun getFontFamily(appFont: AppFont): FontFamily = when (appFont) {
+    AppFont.MANROPE -> ManropeFamily
     AppFont.INTER -> InterFamily
     AppFont.DM_SANS -> DMSansFamily
     AppFont.OPEN_SANS -> OpenSansFamily

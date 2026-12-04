@@ -81,7 +81,7 @@ class DebugSettingsViewModel @Inject constructor(
                     val shouldSelectDefaultTheme = _uiState.value.memberTier == null && event.tier != null
                     dataStore.setMemberTier(event.tier)
                     if (shouldSelectDefaultTheme) {
-                        themeDataStore.setTheme(AppTheme.GOLD)
+                        themeDataStore.setTheme(AppTheme.Default)
                     }
                 }
             }

@@ -335,8 +335,6 @@
     <string name="theme_color_ocean">Samudra</string>
     <string name="theme_color_violet">Lavender</string>
     <string name="theme_color_emerald">Zamrud</string>
-    <string name="theme_color_amber">Amber</string>
-    <string name="theme_color_rose">Mawar</string>
     <string name="theme_color_white">Melati</string>
     <string name="appearance_amoled_mode">Mode AMOLED</string>
     <string name="appearance_amoled_mode_subtitle">Gunakan hitam pekat untuk latar belakang aplikasi</string>
@@ -2445,11 +2443,6 @@
     <string name="collections_editor_tmdb_without_watch_providers">ID penyedia tontonan yang dikecualikan</string>
     <string name="collections_editor_tmdb_without_watch_providers_helper">Kecualikan judul yang tersedia dari nomor penyedia tontonan TMDB ini di wilayah yang dipilih.</string>
     <string name="collections_editor_tmdb_without_watch_providers_placeholder">8|337|350</string>
-    <string name="theme_color_gold">Emas</string>
-    <string name="theme_color_jade">Jade</string>
-    <string name="theme_color_rose_gold">Emas Mawar</string>
-    <string name="theme_color_arctic_blue">Biru Arktik</string>
-    <string name="theme_color_graphite">Grafit</string>
     <string name="theme_color_custom">Kustom</string>
     <string name="custom_theme_title">Gradien kustom Anda</string>
     <string name="custom_theme_subtitle">Pilih tiga warna untuk tema Anda. Pilih warna untuk mengubahnya.</string>

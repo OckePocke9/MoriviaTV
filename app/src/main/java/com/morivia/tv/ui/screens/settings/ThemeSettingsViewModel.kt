@@ -27,11 +27,11 @@ import javax.inject.Inject
 
 data class ThemeSettingsUiState(
     val themesLoaded: Boolean = false,
-    val selectedTheme: AppTheme = AppTheme.WHITE,
-    val customThemeColors: CustomThemeColors = CustomThemeColors.solid(CustomThemeColors.Default.second),
-    val customThemeGradientEnabled: Boolean = false,
+    val selectedTheme: AppTheme = AppTheme.Default,
+    val customThemeColors: CustomThemeColors = CustomThemeColors.Default,
+    val customThemeGradientEnabled: Boolean = true,
     val availableThemes: List<AppTheme> = availableAppThemes(CosmeticEntitlements.None),
-    val selectedFont: AppFont = AppFont.INTER,
+    val selectedFont: AppFont = AppFont.Default,
     val availableFonts: List<AppFont> = AppFont.entries.toList(),
     val amoledMode: Boolean = false,
     val amoledSurfacesMode: Boolean = false,
@@ -81,7 +81,7 @@ class ThemeSettingsViewModel @Inject constructor(
                         customColors = resolveCustomThemeColors(selection.customColors, memberAccess.tier)
                     ),
                     availableAppThemes(entitlements),
-                    memberAccess.tier != null
+                    true // Custom gradients are open to everyone in Morivia.
                 )
             }
                 .distinctUntilChanged()
@@ -89,7 +89,7 @@ class ThemeSettingsViewModel @Inject constructor(
                     _uiState.update { state ->
                         state.copy(
                             themesLoaded = true,
-                            selectedTheme = selection.theme ?: AppTheme.WHITE,
+                            selectedTheme = selection.theme ?: AppTheme.Default,
                             customThemeColors = selection.customColors,
                             customThemeGradientEnabled = gradientEnabled,
                             availableThemes = availableThemes

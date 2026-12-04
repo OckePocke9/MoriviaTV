@@ -1887,8 +1887,6 @@
     <string name="theme_color_ocean">Ocean</string>
     <string name="theme_color_violet">Fiolet</string>
     <string name="theme_color_emerald">Szmaragd</string>
-    <string name="theme_color_amber">Bursztyn</string>
-    <string name="theme_color_rose">Róż</string>
     <string name="theme_color_white">Biel</string>
     <string name="collections_editor_add_source">Dodaj źródło</string>
     <string name="collections_editor_add_tmdb_source">Dodaj źródło TMDB</string>
@@ -3315,11 +3313,6 @@
     <string name="update_preparing_download">Przygotowywanie pobierania</string>
     <string name="update_release_notes">Informacje o wydaniu</string>
 
-    <string name="theme_color_gold">Złoty</string>
-    <string name="theme_color_jade">Jadeit</string>
-    <string name="theme_color_rose_gold">Różowe złoto</string>
-    <string name="theme_color_arctic_blue">Arktyczny</string>
-    <string name="theme_color_graphite">Grafit</string>
     <string name="theme_color_custom">Własny</string>
 
     <string name="addon_delete_confirm_title">Usunąć dodatek?</string>
