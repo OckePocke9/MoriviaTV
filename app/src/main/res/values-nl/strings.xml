@@ -421,9 +421,6 @@
     <string name="update_channel_beta_description">Vroege updates die fouten kunnen bevatten, functies kunnen breken of zich onverwacht kunnen gedragen.</string>
     <string name="about_privacy_policy">Privacybeleid</string>
     <string name="about_privacy_policy_subtitle">Bekijk ons privacybeleid</string>
-    <string name="support_nuvio_name">Steun Nuvio</string>
-    <string name="about_supporters_contributors">Steun Nuvio</string>
-    <string name="about_supporters_contributors_subtitle">Steun het project en bekijk de community-credits</string>
     <string name="about_licenses_attributions">Licenties &amp; naamsvermelding</string>
     <string name="about_licenses_attributions_subtitle">Gegevensbronnen, dankbetuigingen en Android-licenties</string>
     <string name="licenses_attributions_title">Licenties &amp; naamsvermelding</string>
@@ -656,57 +653,8 @@
     <string name="action_back">Terug</string>
     <string name="action_close">Sluiten</string>
 
-    <string name="supporters_contributors_title">Steun Nuvio</string>
-    <string name="supporters_contributors_subtitle">De mensen die Nuvio steunen en de bijdragers die eraan bouwen voor tv en mobiel.</string>
-    <string name="supporters_contributors_supporters_copy">Ondersteuners en donateurs houden het project in beweging, financieren de infrastructuur en maken ruimte voor ambitieuze functies.</string>
-    <string name="supporters_contributors_donate_copy">Nuvio blijft gratis en opensource. Wil je het project steunen, dan kun je helpen de tijd en infrastructuur erachter te dekken.</string>
-    <string name="supporters_contributors_donation_progress_title">Server &amp; onderhoud van deze maand</string>
-    <string name="supporters_contributors_donation_progress_complete">Gedekt. Extra steun gaat nu naar de ontwikkeling.</string>
-    <string name="supporters_contributors_donation_progress_remaining">Na 100% gaat extra steun naar de ontwikkeling.</string>
-    <string name="supporters_contributors_loading_donation_progress">Financieringsvoortgang laden...</string>
-    <string name="supporters_contributors_donate_button">Steun Nuvio</string>
-    <string name="supporters_contributors_qr_title">Scan om te steunen</string>
-    <string name="supporters_contributors_qr_subtitle">Open de link op je telefoon om Nuvio te steunen.</string>
-    <string name="supporters_contributors_qr_hint">Richt je camera op de QR-code of gebruik de knop hieronder.</string>
-    <string name="supporters_contributors_back_button">Terug naar details</string>
-    <string name="supporter_membership_title">Nuvio-ondersteunerslidmaatschap</string>
-    <string name="supporter_membership_description">Nuvio steunen helpt de infrastructuur en doorlopende ontwikkeling te dekken, terwijl de kernervaring gratis blijft voor iedereen.</string>
-    <string name="supporter_membership_view">Lidmaatschap bekijken</string>
-    <string name="supporter_membership_manage">Lidmaatschap beheren</string>
-    <string name="supporter_membership_refresh">Vernieuwen</string>
-    <string name="supporter_membership_refreshing">Vernieuwen</string>
-    <string name="supporter_membership_loading">Lidmaatschap laden…</string>
-    <string name="supporter_membership_unable_load">Kan de lidmaatschapsstatus niet laden. Probeer het opnieuw.</string>
-    <string name="supporter_membership_you_are">Je bent een</string>
-    <string name="supporter_membership_thank_you">Bedankt.</string>
-    <string name="supporter_membership_supporter_since">Ondersteuner sinds %1$s.</string>
-    <string name="supporter_membership_tier_supporter">Ondersteuner</string>
-    <string name="supporter_membership_tier_supporter_plus">Ondersteuner Plus</string>
-    <string name="supporter_membership_connected_title">Patreon is verbonden</string>
-    <string name="supporter_membership_connected_description">Er is geen actieve Nuvio-tier gevonden op dit Patreon-account. Bekijk de beschikbare opties of vernieuw nadat je je Patreon-lidmaatschap hebt gewijzigd.</string>
-    <string name="supporter_membership_scan_support">Scan om lidmaatschap te bekijken</string>
-    <string name="supporter_membership_scan_support_description">Open de pagina Ondersteunerslidmaatschap op je telefoon.</string>
-    <string name="supporter_membership_scan_manage">Scan om lidmaatschap te beheren</string>
-    <string name="supporter_membership_scan_manage_description">Open de Patreon-lidmaatschapsinstellingen op je telefoon.</string>
     <string name="cd_membership_qr">QR-code van de lidmaatschapspagina</string>
-    <string name="supporters_tab">Ondersteuners</string>
-    <string name="sponsors_tab">Sponsors</string>
     <string name="contributors_tab">Bijdragers</string>
-    <string name="supporters_loading">Ondersteuners laden…</string>
-    <string name="supporters_empty">Nog geen ondersteuners gevonden.</string>
-    <string name="supporters_error_title">Kon ondersteuners niet laden</string>
-    <string name="supporters_no_message">Geen bericht gedeeld.</string>
-    <string name="supporters_level_supporter">Ondersteuner</string>
-    <string name="supporters_level_supporter_plus">Ondersteuner+</string>
-    <string name="supporters_since">Steunt Nuvio sinds %1$s</string>
-    <string name="supporters_since_unknown">Steunt Nuvio met trots</string>
-    <string name="supporters_open_donations">Steunpagina openen</string>
-    <string name="sponsors_loading">Sponsors laden…</string>
-    <string name="sponsors_empty">Nog geen sponsors gevonden.</string>
-    <string name="sponsors_error_title">Kon sponsors niet laden</string>
-    <string name="sponsors_detail_copy">Sponsors helpen Nuvio vooruit door steun aan de verschillende onderdelen van de ontwikkeling.</string>
-    <string name="sponsors_channel_unavailable">Sponsorkanaal niet beschikbaar.</string>
-    <string name="sponsors_open_channel">Sponsorkanaal openen</string>
     <string name="contributors_loading">GitHub-bijdragers laden…</string>
     <string name="contributors_empty">Nog geen bijdragers gevonden.</string>
     <string name="contributors_error_title">Kon bijdragers niet laden</string>
@@ -3053,13 +3001,9 @@
     <string name="language_english">Engels</string>
 
     <!-- Supporters / contributors / sponsors errors -->
-    <string name="supporters_error_load">Kan de ondersteuners niet laden.</string>
     <string name="contributors_error_load">Kan de bijdragers niet laden.</string>
-    <string name="sponsors_error_load">Kan de sponsors niet laden.</string>
     <string name="contributors_error_api_not_configured">De bijdragers-API is niet geconfigureerd.</string>
     <string name="contributors_error_api_http">Fout in de bijdragers-API: %1$d</string>
-    <string name="supporters_error_api_http">Fout in de donatie-API: %1$d</string>
-    <string name="sponsors_error_api_http">Fout in de sponsors-API: %1$d</string>
 
     <!-- Contributor role badges -->
     <string name="contributor_role_translator">Vertaler</string>

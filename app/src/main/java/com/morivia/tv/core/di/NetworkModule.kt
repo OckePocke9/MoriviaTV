@@ -9,7 +9,6 @@ import com.morivia.tv.data.remote.api.AniSkipApi
 import com.morivia.tv.data.remote.api.AnimeSkipApi
 import com.morivia.tv.data.remote.api.AuthDiagnosticReportApi
 import com.morivia.tv.data.remote.api.GitHubReleaseApi
-import com.morivia.tv.data.remote.api.SupportersApi
 import com.morivia.tv.data.remote.api.TraktApi
 import com.morivia.tv.data.remote.api.TrailerApi
 import com.morivia.tv.data.remote.api.IntroDbApi
@@ -503,21 +502,6 @@ object NetworkModule {
     @Singleton
     fun provideUniqueContributionsApi(@Named("uniqueContributions") retrofit: Retrofit): UniqueContributionsApi =
         retrofit.create(UniqueContributionsApi::class.java)
-
-    @Provides
-    @Singleton
-    @Named("supporters")
-    fun provideSupportersRetrofit(okHttpClient: OkHttpClient, moshi: Moshi): Retrofit =
-        Retrofit.Builder()
-            .baseUrl(normalizedBaseUrl(BuildConfig.SUPPORTERS_API_BASE_URL, "https://nuvio.tv/"))
-            .client(okHttpClient)
-            .addConverterFactory(MoshiConverterFactory.create(moshi))
-            .build()
-
-    @Provides
-    @Singleton
-    fun provideSupportersApi(@Named("supporters") retrofit: Retrofit): SupportersApi =
-        retrofit.create(SupportersApi::class.java)
 
     @Provides
     @Singleton

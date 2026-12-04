@@ -423,9 +423,6 @@
     <string name="update_channel_beta_description">Mises à jour anticipées pouvant contenir des bugs, perturber des fonctionnalités ou se comporter de façon inattendue.</string>
     <string name="about_privacy_policy">Politique de confidentialité</string>
     <string name="about_privacy_policy_subtitle">Consulter notre politique de confidentialité</string>
-    <string name="support_nuvio_name">Soutenir Nuvio</string>
-    <string name="about_supporters_contributors">Soutenir Nuvio</string>
-    <string name="about_supporters_contributors_subtitle">Soutenez le projet et consultez les remerciements de la communauté</string>
     <string name="about_licenses_attributions">Licences et attributions</string>
     <string name="about_licenses_attributions_subtitle">Sources de données, remerciements et licences Android</string>
     <string name="licenses_attributions_title">Licences et attributions</string>
@@ -659,57 +656,8 @@
     <string name="action_back">Retour</string>
     <string name="action_close">Fermer</string>
 
-    <string name="supporters_contributors_title">Soutenir Nuvio</string>
-    <string name="supporters_contributors_subtitle">Les personnes qui soutiennent Nuvio et les contributeurs qui le développent sur TV et sur mobile.</string>
-    <string name="supporters_contributors_supporters_copy">Les supporters et les donateurs permettent au projet de continuer à avancer, financent l’infrastructure et laissent de la place à des fonctionnalités ambitieuses.</string>
-    <string name="supporters_contributors_donate_copy">Nuvio restera gratuit et open source. Si vous souhaitez soutenir le projet, vous pouvez aider à couvrir le temps et l’infrastructure nécessaires à son développement.</string>
-    <string name="supporters_contributors_donation_progress_title">Serveur et maintenance de ce mois-ci</string>
-    <string name="supporters_contributors_donation_progress_complete">Couverts. Tout soutien supplémentaire est désormais consacré au développement.</string>
-    <string name="supporters_contributors_donation_progress_remaining">Au-delà de 100&#160;%, tout soutien supplémentaire est consacré au développement.</string>
-    <string name="supporters_contributors_loading_donation_progress">Chargement de la progression du financement…</string>
-    <string name="supporters_contributors_donate_button">Soutenir Nuvio</string>
-    <string name="supporters_contributors_qr_title">Scanner pour soutenir</string>
-    <string name="supporters_contributors_qr_subtitle">Ouvrez le lien sur votre téléphone pour soutenir Nuvio.</string>
-    <string name="supporters_contributors_qr_hint">Pointez l’appareil photo de votre téléphone vers le code QR ou utilisez le bouton ci-dessous.</string>
-    <string name="supporters_contributors_back_button">Retour aux détails</string>
-    <string name="supporter_membership_title">Adhésion Supporter Nuvio</string>
-    <string name="supporter_membership_description">Soutenir Nuvio aide à couvrir l’infrastructure et le développement continu, tout en gardant l’expérience de base gratuite pour tous.</string>
-    <string name="supporter_membership_view">Voir l’adhésion</string>
-    <string name="supporter_membership_manage">Gérer l’adhésion</string>
-    <string name="supporter_membership_refresh">Actualiser</string>
-    <string name="supporter_membership_refreshing">Actualisation</string>
-    <string name="supporter_membership_loading">Chargement de l’adhésion…</string>
-    <string name="supporter_membership_unable_load">Impossible de charger l’état de l’adhésion. Veuillez réessayer.</string>
-    <string name="supporter_membership_you_are">Vous êtes</string>
-    <string name="supporter_membership_thank_you">Merci.</string>
-    <string name="supporter_membership_supporter_since">Supporter depuis %1$s.</string>
-    <string name="supporter_membership_tier_supporter">Supporter</string>
-    <string name="supporter_membership_tier_supporter_plus">Supporter Plus</string>
-    <string name="supporter_membership_connected_title">Patreon est connecté</string>
-    <string name="supporter_membership_connected_description">Aucun niveau Nuvio actif n’a été trouvé sur ce compte Patreon. Consultez les options disponibles ou actualisez après avoir modifié votre adhésion Patreon.</string>
-    <string name="supporter_membership_scan_support">Scanner pour voir l’adhésion</string>
-    <string name="supporter_membership_scan_support_description">Ouvrez la page d’adhésion Supporter sur votre téléphone.</string>
-    <string name="supporter_membership_scan_manage">Scanner pour gérer l’adhésion</string>
-    <string name="supporter_membership_scan_manage_description">Ouvrez les paramètres d’adhésion Patreon sur votre téléphone.</string>
     <string name="cd_membership_qr">Code QR de la page d’adhésion</string>
-    <string name="supporters_tab">Supporters</string>
-    <string name="sponsors_tab">Sponsors</string>
     <string name="contributors_tab">Contributeurs</string>
-    <string name="supporters_loading">Chargement des supporters…</string>
-    <string name="supporters_empty">Aucun supporter trouvé pour le moment.</string>
-    <string name="supporters_error_title">Impossible de charger les supporters</string>
-    <string name="supporters_no_message">Aucun message partagé.</string>
-    <string name="supporters_level_supporter">Supporter</string>
-    <string name="supporters_level_supporter_plus">Supporter+</string>
-    <string name="supporters_since">Soutient Nuvio depuis %1$s</string>
-    <string name="supporters_since_unknown">Soutient Nuvio avec fierté</string>
-    <string name="supporters_open_donations">Ouvrir la page de soutien</string>
-    <string name="sponsors_loading">Chargement des sponsors…</string>
-    <string name="sponsors_empty">Aucun sponsor trouvé pour le moment.</string>
-    <string name="sponsors_error_title">Impossible de charger les sponsors</string>
-    <string name="sponsors_detail_copy">Les sponsors font avancer Nuvio en soutenant les différents aspects de son développement.</string>
-    <string name="sponsors_channel_unavailable">Canal sponsor indisponible.</string>
-    <string name="sponsors_open_channel">Ouvrir le canal sponsor</string>
     <string name="contributors_loading">Chargement des contributeurs GitHub…</string>
     <string name="contributors_empty">Aucun contributeur trouvé pour le moment.</string>
     <string name="contributors_error_title">Impossible de charger les contributeurs</string>
@@ -3140,13 +3088,9 @@
     <string name="language_english">Anglais</string>
 
     <!-- Supporters / contributors / sponsors errors -->
-    <string name="supporters_error_load">Impossible de charger les supporters.</string>
     <string name="contributors_error_load">Impossible de charger les contributeurs.</string>
-    <string name="sponsors_error_load">Impossible de charger les sponsors.</string>
     <string name="contributors_error_api_not_configured">L’API des contributeurs n’est pas configurée.</string>
     <string name="contributors_error_api_http">Erreur de l’API des contributeurs&#160;: %1$d</string>
-    <string name="supporters_error_api_http">Erreur de l’API des dons&#160;: %1$d</string>
-    <string name="sponsors_error_api_http">Erreur de l’API des sponsors&#160;: %1$d</string>
 
     <!-- Contributor role badges -->
     <string name="contributor_role_translator">Traducteur</string>

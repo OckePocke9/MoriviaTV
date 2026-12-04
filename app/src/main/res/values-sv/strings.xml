@@ -187,8 +187,6 @@
     <string name="about_check_updates_subtitle">Ladda ner senaste versionen</string>
     <string name="about_privacy_policy">Integritetspolicy</string>
     <string name="about_privacy_policy_subtitle">Visa vår integritetspolicy</string>
-    <string name="about_supporters_contributors">Supportrar &amp; bidragsgivare</string>
-    <string name="about_supporters_contributors_subtitle">Öppen erkänsla och projektcredits</string>
 
     <!-- SettingsScreen categories -->
 
@@ -228,22 +226,7 @@
     <string name="action_close">Stäng</string>
 
     <!-- SupportersContributorsScreen -->
-    <string name="supporters_contributors_title">Supportrar &amp; bidragsgivare</string>
-    <string name="supporters_contributors_subtitle">Människorna bakom Nuvio och bidragsgivarna som bygger det för TV och mobil.</string>
-    <string name="supporters_contributors_supporters_copy">Supportrar och donatorer hjälper projektet framåt, finansierar infrastruktur och skapar utrymme för ambitiösa funktioner.</string>
-    <string name="supporters_contributors_donate_copy">Nuvio förblir gratis och öppen källkod. Om du vill stödja projektet kan du hjälpa till att täcka tiden och infrastrukturen bakom det.</string>
-    <string name="supporters_contributors_donate_button">Donera till Nuvio</string>
-    <string name="supporters_contributors_qr_title">Skanna för att donera</string>
-    <string name="supporters_contributors_qr_subtitle">Öppna länken på din telefon för att stödja Nuvio.</string>
-    <string name="supporters_contributors_qr_hint">Rikta kameran mot QR-koden eller använd knappen nedan.</string>
-    <string name="supporters_contributors_back_button">Tillbaka till detaljer</string>
-    <string name="supporters_tab">Supportrar</string>
     <string name="contributors_tab">Bidragsgivare</string>
-    <string name="supporters_loading">Laddar supportrar…</string>
-    <string name="supporters_empty">Inga supportrar hittade ännu.</string>
-    <string name="supporters_error_title">Kunde inte ladda supportrar</string>
-    <string name="supporters_no_message">Inget meddelande delat.</string>
-    <string name="supporters_open_donations">Öppna donationssidan</string>
     <string name="contributors_loading">Laddar GitHub-bidragsgivare…</string>
     <string name="contributors_empty">Inga bidragsgivare hittade ännu.</string>
     <string name="contributors_error_title">Kunde inte ladda bidragsgivare</string>
