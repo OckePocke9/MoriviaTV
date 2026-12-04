@@ -88,11 +88,10 @@ class AvatarRepository @Inject constructor(
     private var lastStandardRefreshAtMs = 0L
     private var lastMemberRefreshAtMs = 0L
 
-    suspend fun getAvatarCatalog(hasMemberAccess: Boolean = false): List<AvatarCatalogItem> {
+    suspend fun getAvatarCatalog(): List<AvatarCatalogItem> {
         val hadStandardCache = cachedStandardCatalog != null
         val standardCatalog = getStandardAvatarCatalog()
         if (hadStandardCache) refreshStandardCatalogInBackground()
-        if (!hasMemberAccess) return standardCatalog
         val hadMemberCache = cachedMemberCatalog != null
         val memberCatalog = getMemberAvatarCatalog()
         if (hadMemberCache) refreshMemberCatalogInBackground()

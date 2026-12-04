@@ -159,22 +159,18 @@ import com.morivia.tv.data.local.ExperienceModeDataStore
 import com.morivia.tv.data.local.LayoutPreferenceDataStore
 import com.morivia.tv.data.local.StartupAuthNotice
 import com.morivia.tv.data.local.ThemeDataStore
-import com.morivia.tv.data.repository.MemberAccessRepository
 import com.morivia.tv.data.remote.supabase.AvatarRepository
 import com.morivia.tv.domain.model.AppFont
 import com.morivia.tv.domain.model.AppTheme
 import com.morivia.tv.domain.model.CustomThemeColors
 import com.morivia.tv.domain.model.AuthState
 import com.morivia.tv.domain.model.CardDepthStyle
-import com.morivia.tv.domain.model.CosmeticEntitlement
 import com.morivia.tv.domain.model.DiscoverLocation
 import com.morivia.tv.domain.model.ExperienceMode
-import com.morivia.tv.domain.model.MemberAccess
 import com.morivia.tv.domain.model.ProfileBackgroundSelection
 import com.morivia.tv.domain.model.resolveProfileBackgroundSelection
 import com.morivia.tv.domain.model.SettingsUiStyle
 import com.morivia.tv.domain.model.resolveAppTheme
-import com.morivia.tv.domain.model.resolveCustomThemeColors
 import com.morivia.tv.domain.deeplink.AppDeepLink
 import com.morivia.tv.domain.repository.AddonRepository
 import com.morivia.tv.ui.components.MoriviaScrollDefaults
@@ -188,7 +184,6 @@ import com.morivia.tv.ui.navigation.MoriviaNavHost
 import com.morivia.tv.ui.navigation.Screen
 import com.morivia.tv.ui.navigation.rememberNavSessionViewModelStoreOwner
 import com.morivia.tv.ui.screens.party.PartyEffects
-import com.morivia.tv.ui.membership.LocalMemberAccess
 import com.morivia.tv.ui.screens.account.AuthQrSignInScreen
 import com.morivia.tv.ui.screens.addon.EssentialAddonSetupScreen
 import com.morivia.tv.ui.screens.profile.ProfileSelectionScreen
@@ -249,7 +244,6 @@ data class DrawerItem(
 private data class MainUiPrefs(
     val theme: AppTheme = AppTheme.Default,
     val customThemeColors: CustomThemeColors = CustomThemeColors.Default,
-    val memberAccess: MemberAccess = MemberAccess.None,
     val font: AppFont = AppFont.Default,
     val amoledMode: Boolean = false,
     val amoledSurfacesMode: Boolean = false,
@@ -281,9 +275,6 @@ open class MainActivity : ComponentActivity() {
 
     @Inject
     lateinit var experienceModeDataStore: ExperienceModeDataStore
-
-    @Inject
-    lateinit var memberAccessRepository: MemberAccessRepository
 
     @Inject
     lateinit var addonRepository: AddonRepository
@@ -496,13 +487,9 @@ open class MainActivity : ComponentActivity() {
             }
 
             var avatarCatalog by remember { mutableStateOf(emptyList<com.morivia.tv.data.remote.supabase.AvatarCatalogItem>()) }
-            val avatarMemberAccess by memberAccessRepository.access.collectAsState()
-            val hasProfileAvatarAccess = avatarMemberAccess.entitlements
-                .includes(CosmeticEntitlement.PROFILE_AVATARS)
-
-            LaunchedEffect(hasProfileAvatarAccess) {
+            LaunchedEffect(Unit) {
                 avatarCatalog = runCatching {
-                    avatarRepository.getAvatarCatalog(hasProfileAvatarAccess)
+                    avatarRepository.getAvatarCatalog()
                 }
                     .getOrDefault(emptyList())
             }
@@ -517,17 +504,10 @@ open class MainActivity : ComponentActivity() {
                 startupSession,
                 themeDataStore,
                 layoutPreferenceDataStore,
-                experienceModeDataStore,
-                memberAccessRepository
+                experienceModeDataStore
             ) {
-                val activeThemeFlow = combine(
-                    themeDataStore.themeSelection,
-                    memberAccessRepository.access
-                ) { selection, memberAccess ->
-                    selection.copy(
-                        theme = resolveAppTheme(selection.theme, memberAccess.entitlements),
-                        customColors = resolveCustomThemeColors(selection.customColors, memberAccess.tier)
-                    ) to memberAccess
+                val activeThemeFlow = themeDataStore.themeSelection.map { selection ->
+                    selection.copy(theme = resolveAppTheme(selection.theme))
                 }
                 // Group flows into two batches to reduce intermediate flow allocations.
                 // Each batch uses a single combine() instead of chaining .combine() calls,
@@ -538,11 +518,10 @@ open class MainActivity : ComponentActivity() {
                     themeDataStore.amoledMode,
                     themeDataStore.amoledSurfacesMode,
                     experienceModeDataStore.mode,
-                ) { themeAndAccess, font, amoledMode, amoledSurfacesMode, experienceMode ->
+                ) { themeSelection, font, amoledMode, amoledSurfacesMode, experienceMode ->
                     MainUiPrefs(
-                        theme = themeAndAccess.first.theme ?: AppTheme.Default,
-                        customThemeColors = themeAndAccess.first.customColors,
-                        memberAccess = themeAndAccess.second,
+                        theme = themeSelection.theme ?: AppTheme.Default,
+                        customThemeColors = themeSelection.customColors,
                         font = font,
                         amoledMode = amoledMode,
                         amoledSurfacesMode = amoledSurfacesMode,
@@ -642,10 +621,7 @@ open class MainActivity : ComponentActivity() {
                 }
                 val highlighterEnabled = BuildConfig.IS_DEBUG_BUILD && mainUiPrefs.composeHighlighterEnabled
                 com.morivia.tv.ui.util.RecompositionHighlighterFlag.enabled = highlighterEnabled
-                val profileBgSelection = resolveProfileBackgroundSelection(
-                    profile = activeProfile,
-                    entitlements = mainUiPrefs.memberAccess.entitlements
-                )
+                val profileBgSelection = resolveProfileBackgroundSelection(activeProfile)
                 val profileBgCatalog by profileBackgroundRepository.catalog.collectAsState()
                 // Cache splash background in SharedPreferences so the splash
                 // can show the correct background on cold start when
@@ -725,7 +701,6 @@ open class MainActivity : ComponentActivity() {
                     LocalCardDepthStyle provides mainUiPrefs.cardDepthStyle,
                     LocalLandscapePosterMode provides mainUiPrefs.landscapePosterMode,
                     LocalAlwaysBackdropWithLogo provides mainUiPrefs.alwaysBackdropWithLogo,
-                    LocalMemberAccess provides mainUiPrefs.memberAccess,
                     LocalAmbientIdleController provides ambientIdleController,
                     com.morivia.tv.core.player.LocalTrailerPlayerPool provides trailerPlayerPool,
                     com.morivia.tv.core.player.LocalBackgroundTrailerController provides backgroundTrailerController,
@@ -1350,7 +1325,6 @@ open class MainActivity : ComponentActivity() {
         super.onResume()
         ambientIdleController.dismiss()
         if (::jankStats.isInitialized) jankStats.isTrackingEnabled = true
-        memberAccessRepository.refreshIfStale()
         lifecycleScope.launch {
             deviceSessionRegistration.requestForegroundRegistration()
             startupSyncService.requestForegroundSync()

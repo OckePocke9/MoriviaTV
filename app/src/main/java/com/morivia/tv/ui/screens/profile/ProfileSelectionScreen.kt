@@ -127,7 +127,6 @@ import com.morivia.tv.ui.components.ProfileBackgroundPicker
 import com.morivia.tv.ui.components.ProfileAvatarCircle
 import com.morivia.tv.ui.components.ProfileEditorTab
 import com.morivia.tv.ui.components.ProfileEditorTabs
-import com.morivia.tv.ui.membership.Membership
 import com.morivia.tv.ui.util.rememberLongPressKeyTracker
 import com.morivia.tv.domain.model.ProfileBackgroundSelection
 import com.morivia.tv.domain.model.resolveProfileBackgroundSelection
@@ -237,7 +236,6 @@ fun ProfileSelectionScreen(
     val profileBackgroundsById = remember(profileBackgroundCatalog) {
         profileBackgroundCatalog.associateBy { it.id }
     }
-    val memberAccess = Membership.access
     var focusedAvatarColor by remember { mutableStateOf(MoriviaPrimitives.blue500) }
     var focusedProfileId by remember { mutableStateOf<Int?>(null) }
     var showCreateProfile by remember { mutableStateOf(false) }
@@ -326,10 +324,7 @@ fun ProfileSelectionScreen(
     Box(modifier = Modifier.fillMaxSize()) {
         val overlayProfileColor = pinOverlayState?.profile?.avatarColorHex?.let(::parseProfileColor)
         val backgroundProfile = pinOverlayState?.profile ?: focusedProfile
-        val backgroundSelection = resolveProfileBackgroundSelection(
-            profile = backgroundProfile,
-            entitlements = memberAccess.entitlements
-        )
+        val backgroundSelection = resolveProfileBackgroundSelection(backgroundProfile)
         LaunchedEffect(backgroundSelection) {
             val selectedId = (backgroundSelection as? ProfileBackgroundSelection.Catalog)?.id
             if (selectedId != null) viewModel.loadProfileBackground(selectedId)

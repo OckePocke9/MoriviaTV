@@ -2,12 +2,9 @@ package com.morivia.tv.ui.screens.settings
 
 import com.morivia.tv.MainDispatcherRule
 import com.morivia.tv.data.local.ThemeDataStore
-import com.morivia.tv.data.repository.MemberAccessRepository
 import com.morivia.tv.domain.model.AppFont
 import com.morivia.tv.domain.model.AppTheme
 import com.morivia.tv.domain.model.CustomThemeColors
-import com.morivia.tv.domain.model.MemberAccess
-import com.morivia.tv.domain.model.MemberTier
 import com.morivia.tv.domain.model.SettingsUiStyle
 import com.morivia.tv.domain.model.ThemeSelection
 import com.morivia.tv.launcher.AppIconManager
@@ -32,7 +29,6 @@ class ThemeSettingsViewModelTest {
 
     private val gradient = CustomThemeColors(0x112233, 0x445566, 0x778899)
     private val selection = MutableStateFlow(ThemeSelection(AppTheme.CUSTOM, gradient))
-    private val access = MutableStateFlow(MemberAccess.None)
     private val store = mockk<ThemeDataStore> {
         every { themeSelection } returns selection
         every { selectedFont } returns flowOf(AppFont.INTER)
@@ -61,26 +57,8 @@ class ThemeSettingsViewModelTest {
         assertEquals(ThemeSelection(AppTheme.CUSTOM, gradient), selection.value)
     }
 
-    @Test
-    fun membershipChangesDoNotChangeTheCustomTheme() = runTest {
-        val viewModel = createViewModel()
-        runCurrent()
-        val availableThemes = viewModel.uiState.value.availableThemes
-
-        MemberTier.entries.forEach { tier ->
-            access.value = MemberAccess.preview(tier)
-            runCurrent()
-
-            assertTrue(viewModel.uiState.value.customThemeGradientEnabled)
-            assertEquals(gradient, viewModel.uiState.value.customThemeColors)
-            assertEquals(availableThemes, viewModel.uiState.value.availableThemes)
-        }
-        coVerify(exactly = 0) { store.setCustomTheme(any()) }
-    }
-
     private fun createViewModel(): ThemeSettingsViewModel {
-        val members = mockk<MemberAccessRepository> { every { access } returns this@ThemeSettingsViewModelTest.access }
         val icons = mockk<AppIconManager> { every { state } returns MutableStateFlow(AppIconSettingsState()) }
-        return ThemeSettingsViewModel(store, members, icons)
+        return ThemeSettingsViewModel(store, icons)
     }
 }

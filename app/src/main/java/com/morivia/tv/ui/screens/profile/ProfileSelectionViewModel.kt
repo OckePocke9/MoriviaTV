@@ -13,8 +13,6 @@ import com.morivia.tv.data.remote.supabase.AvatarRepository
 import com.morivia.tv.data.remote.supabase.ProfileBackgroundCatalogItem
 import com.morivia.tv.data.remote.supabase.ProfileBackgroundRepository
 import com.morivia.tv.data.remote.supabase.SupabaseProfilePinVerifyResult
-import com.morivia.tv.data.repository.MemberAccessRepository
-import com.morivia.tv.domain.model.CosmeticEntitlement
 import com.morivia.tv.domain.model.UserProfile
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CancellationException
@@ -49,7 +47,6 @@ class ProfileSelectionViewModel @Inject constructor(
     private val profileSettingsSyncService: ProfileSettingsSyncService,
     private val avatarRepository: AvatarRepository,
     private val profileBackgroundRepository: ProfileBackgroundRepository,
-    memberAccessRepository: MemberAccessRepository,
     private val profileLockStateDataStore: ProfileLockStateDataStore,
     private val themeDataStore: com.morivia.tv.data.local.ThemeDataStore
 ) : ViewModel() {
@@ -62,21 +59,11 @@ class ProfileSelectionViewModel @Inject constructor(
     private val _avatarCatalog = MutableStateFlow<List<AvatarCatalogItem>>(emptyList())
     val avatarCatalog: StateFlow<List<AvatarCatalogItem>> = _avatarCatalog.asStateFlow()
 
-    val hasProfileAvatarAccess: StateFlow<Boolean> = memberAccessRepository.access
-        .map { access -> access.entitlements.includes(CosmeticEntitlement.PROFILE_AVATARS) }
-        .distinctUntilChanged()
-        .stateIn(viewModelScope, SharingStarted.Eagerly, false)
+    // Every profile can use all avatars and profile backgrounds in Morivia.
+    val hasProfileBackgroundAccess: StateFlow<Boolean> = MutableStateFlow(true).asStateFlow()
 
-    val hasProfileBackgroundAccess: StateFlow<Boolean> = memberAccessRepository.access
-        .map { access -> access.entitlements.includes(CosmeticEntitlement.PROFILE_BACKGROUNDS) }
-        .distinctUntilChanged()
-        .stateIn(viewModelScope, SharingStarted.Eagerly, false)
-
-    val profileBackgroundCatalog: StateFlow<List<ProfileBackgroundCatalogItem>> = combine(
-        profileBackgroundRepository.catalog,
-        hasProfileBackgroundAccess
-    ) { catalog, hasAccess -> if (hasAccess) catalog else emptyList() }
-        .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+    val profileBackgroundCatalog: StateFlow<List<ProfileBackgroundCatalogItem>> =
+        profileBackgroundRepository.catalog
 
     private val _isCreating = MutableStateFlow(false)
     val isCreating: StateFlow<Boolean> = _isCreating.asStateFlow()
@@ -100,20 +87,8 @@ class ProfileSelectionViewModel @Inject constructor(
 
     init {
         refreshProfilePinStates()
-        viewModelScope.launch {
-            hasProfileAvatarAccess.collectLatest { hasAccess ->
-                loadAvatarCatalog(hasAccess)
-            }
-        }
-        viewModelScope.launch {
-            hasProfileBackgroundAccess.collectLatest { hasAccess ->
-                if (hasAccess) {
-                    profileBackgroundRepository.ensureLoaded()
-                } else {
-                    profileBackgroundRepository.invalidateCache()
-                }
-            }
-        }
+        viewModelScope.launch { loadAvatarCatalogNow() }
+        profileBackgroundRepository.ensureLoaded()
         viewModelScope.launch {
             profiles.flatMapLatest { profileList ->
                 if (profileList.isEmpty()) {
@@ -134,13 +109,13 @@ class ProfileSelectionViewModel @Inject constructor(
 
     fun loadAvatarCatalog() {
         viewModelScope.launch {
-            loadAvatarCatalog(hasProfileAvatarAccess.value)
+            loadAvatarCatalogNow()
         }
     }
 
-    private suspend fun loadAvatarCatalog(hasMemberAccess: Boolean) {
+    private suspend fun loadAvatarCatalogNow() {
         try {
-            _avatarCatalog.value = avatarRepository.getAvatarCatalog(hasMemberAccess)
+            _avatarCatalog.value = avatarRepository.getAvatarCatalog()
         } catch (error: CancellationException) {
             throw error
         } catch (error: Exception) {
@@ -154,11 +129,11 @@ class ProfileSelectionViewModel @Inject constructor(
     }
 
     fun loadProfileBackground(id: String) {
-        if (hasProfileBackgroundAccess.value) profileBackgroundRepository.loadSelectedAndPreload(id)
+        profileBackgroundRepository.loadSelectedAndPreload(id)
     }
 
     fun preloadProfileBackgrounds() {
-        if (hasProfileBackgroundAccess.value) profileBackgroundRepository.preloadImages()
+        profileBackgroundRepository.preloadImages()
     }
 
     var isSelectingProfile = false
