@@ -210,15 +210,6 @@
     <string name="action_close">Uždaryti</string>
 
     <!-- SupportersContributorsScreen -->
-    <string name="contributors_tab">Pagalbininkai</string>
-    <string name="contributors_loading">Įkeliami „GitHub“ pagalbininkai…</string>
-    <string name="contributors_empty">Pagalbininkų dar nerasta.</string>
-    <string name="contributors_error_title">Nepavyko įkelti pagalbininkų</string>
-    <string name="contributors_total_contributions">Iš viso prisidėta: %1$d</string>
-    <string name="contributors_open_github">Atidaryti „GitHub“ profilį</string>
-    <string name="contributors_show_kofi_qr">Rodyti „Ko-fi“ QR</string>
-    <string name="contributors_hide_kofi_qr">Slėpti „Ko-fi“ QR</string>
-    <string name="contributors_profile_unavailable">„GitHub“ profilio nuoroda nepasiekiama.</string>
 
     <!-- PlaybackSettingsSections -->
     <string name="playback_loading_overlay">Įkėlimo perdanga</string>
@@ -1431,7 +1422,6 @@
     <string name="action_apply">Taikyti</string>
     <string name="sub_opacity">Nepermatomumas</string>
     <string name="action_back">Grįžti</string>
-    <string name="cd_membership_qr">Narystės puslapio QR kodas</string>
     <string name="playback_section_player_title">Grotuvas</string>
     <string name="playback_section_player_title_desc">Numatytasis grotuvas, vidinis variklis ir atsarginis pasirinkimas įvykus klaidai.</string>
     <string name="playback_section_stream_selection">Srauto pasirinkimas</string>
@@ -1951,11 +1941,6 @@
     <string name="debug_progress_indicator_small">Mažas</string>
     <string name="debug_progress_indicator_default">Numatytasis</string>
     <string name="debug_progress_indicator_large">Didelis</string>
-    <string name="debug_member_tier_title">Imituoti rėmėjo lygį</string>
-    <string name="debug_member_tier_subtitle">Pasirinkite patvirtinto rėmėjo lygį, grąžinamą šioje derinimo versijoje</string>
-    <string name="debug_member_tier_none">Nėra</string>
-    <string name="debug_member_tier_one">Rėmėjas</string>
-    <string name="debug_member_tier_two">Rėmėjas+</string>
     <string name="debug_buffer_logs_title">Įjungti BUFFER žurnalus</string>
     <string name="debug_buffer_logs_subtitle">Periodiškai įrašyti grotuvo buferio diagnostiką į logcat (pagal nutylėjimą išjungta)</string>
     <string name="debug_section_library">Biblioteka</string>
@@ -2520,8 +2505,6 @@
     <string name="cd_open_discover">Atidaryti skiltį „Atrasti“</string>
     <string name="cd_clear_search">Išvalyti paiešką</string>
     <string name="cd_voice_search">Paieška balsu</string>
-    <string name="cd_donation_qr">Paramos QR kodas</string>
-    <string name="cd_contributor_qr">Pagalbininko paramos QR kodas</string>
     <string name="cd_expand">Išskleisti %1$s</string>
     <string name="cd_collapse">Suskleisti %1$s</string>
     <string name="cd_qr_login">Prisijungimo QR kodas</string>
@@ -2976,11 +2959,6 @@
     <string name="web_tmdb_collection_fallback">TMDB kolekcija %1$d</string>
     <string name="web_error_invalid_request_body">Netinkamas užklausos turinys</string>
     <string name="language_english">Anglų</string>
-    <string name="contributors_error_load">Nepavyko įkelti prisidėjusiųjų.</string>
-    <string name="contributors_error_api_not_configured">Prisidėjusiųjų API nesukonfigūruota.</string>
-    <string name="contributors_error_api_http">Prisidėjusiųjų API klaida: %1$d</string>
-    <string name="contributor_role_translator">Vertėjas</string>
-    <string name="contributor_role_maintainer">Prižiūrėtojas</string>
     <string name="network_error_empty_response_body">Tuščias atsakymo turinys</string>
     <string name="network_error_unknown">Įvyko nežinoma klaida</string>
     <string name="network_fast_error_script_path_missing">fast.com: scenarijaus kelias nerastas</string>

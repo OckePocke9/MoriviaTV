@@ -494,15 +494,6 @@
     <string name="action_close">மூடு</string>
 
         <!-- SupportersContributorsScreen -->
-    <string name="contributors_tab">பங்களிப்பாளர்கள்</string>
-    <string name="contributors_loading">GitHub பங்களிப்பாளர்கள் ஏற்றப்படுகிறது…</string>
-    <string name="contributors_empty">இன்னும் பங்களிப்பாளர்கள் இல்லை.</string>
-    <string name="contributors_error_title">பங்களிப்பாளர்களை ஏற்ற முடியவில்லை</string>
-    <string name="contributors_total_contributions">மொத்த பங்களிப்புகள் %1$d</string>
-    <string name="contributors_open_github">GitHub சுயவிவரத்தை திற</string>
-    <string name="contributors_show_kofi_qr">Ko-fi QR-ஐ காட்டு</string>
-    <string name="contributors_hide_kofi_qr">Ko-fi QR-ஐ மறை</string>
-    <string name="contributors_profile_unavailable">GitHub சுயவிவர இணைப்பு கிடைக்கவில்லை.</string>
 
     <!-- PlaybackSettingsSections -->
     <string name="playback_loading_overlay">ஏற்றும் மேலடுக்கு</string>
@@ -1722,8 +1713,6 @@
     <string name="cd_imdb">ஐஎம்டிபி</string>
     <string name="cd_open_discover">டிஸ்கவரை திற</string>
     <string name="cd_voice_search">குரல் தேடல்</string>
-    <string name="cd_donation_qr">நன்கொடை க்யூஆர் குறியீடு</string>
-    <string name="cd_contributor_qr">பங்களிப்பாளர் ஆதரவு க்யூஆர் குறியீடு</string>
     <string name="cd_expand">விரிவு செய் %1$s</string>
     <string name="cd_collapse">சுருக்கு %1$s</string>
     <string name="cd_qr_login">க்யூஆர் உள்நுழைவு குறியீடு</string>
@@ -2159,14 +2148,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">ஆங்கிலம்</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">பங்களிப்பாளர்களை ஏற்ற முடியவில்லை.</string>
-    <string name="contributors_error_api_not_configured">பங்களிப்பாளர்கள் ஏபிஐ அமைக்கப்படவில்லை.</string>
-    <string name="contributors_error_api_http">பங்களிப்பாளர்கள் ஏபிஐ பிழை: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">மொழிபெயர்ப்பாளர்</string>
-    <string name="contributor_role_maintainer">பராமரிப்பாளர்</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">காலியான பதில் உட்பொருள்</string>

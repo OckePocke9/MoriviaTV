@@ -557,17 +557,7 @@
   <string name="action_back">Πίσω</string>
   <string name="action_close">Κλείσιμο</string>
   <!-- SupportersContributorsScreen -->
-  <string name="contributors_tab">Συνεισφέροντες</string>
-  <string name="contributors_loading">Φόρτωση συνεισφερόντων από GitHub…</string>
-  <string name="contributors_empty">Δεν βρέθηκαν ακόμα συνεισφέροντες.</string>
-  <string name="contributors_error_title">Δεν ήταν δυνατή η φόρτωση συνεισφερόντων</string>
-  <string name="contributors_total_contributions">%1$d συνολικές συνεισφορές</string>
-  <string name="contributors_open_github">Άνοιγμα προφίλ GitHub</string>
-  <string name="contributors_show_kofi_qr">Εμφάνιση QR Ko-fi</string>
-  <string name="contributors_hide_kofi_qr">Απόκρυψη QR Ko-fi</string>
-  <string name="contributors_profile_unavailable">Ο σύνδεσμος προφίλ GitHub δεν είναι διαθέσιμος.</string>
   <!-- SupporterMembershipPanel -->
-  <string name="cd_membership_qr">QR code σελίδας συνδρομής</string>
   <!-- PlaybackSettingsSections -->
   <string name="playback_section_player_title">Πρόγραμμα αναπαραγωγής</string>
   <string name="playback_section_player_title_desc">Προεπιλεγμένο πρόγραμμα αναπαραγωγής, εσωτερική μηχανή και εφεδρική εναλλαγή σε περίπτωση σφάλματος.</string>
@@ -1379,11 +1369,6 @@
   <string name="debug_account_tab_subtitle">Εμφάνιση καρτέλας Λογαριασμός στην πλοήγηση Ρυθμίσεων</string>
   <string name="debug_sync_code_title">Λειτουργίες Sync Code</string>
   <string name="debug_sync_code_subtitle">Εμφάνιση κουμπιών Generate/Enter Sync Code στις Ρυθμίσεις λογαριασμού</string>
-  <string name="debug_member_tier_title">Προσομοίωση βαθμίδας υποστηρικτή</string>
-  <string name="debug_member_tier_subtitle">Επιλέξτε την επαληθευμένη βαθμίδα υποστηρικτή που επιστρέφεται σε αυτό το debug build</string>
-  <string name="debug_member_tier_none">Κανένα</string>
-  <string name="debug_member_tier_one">Υποστηρικτής</string>
-  <string name="debug_member_tier_two">Υποστηρικτής+</string>
   <string name="debug_section_account">Λογαριασμός</string>
   <string name="debug_manual_signin_title">Χειροκίνητη σύνδεση</string>
   <string name="debug_manual_signin_subtitle">Σύνδεση με email και κωδικό πρόσβασης (Supabase auth)</string>
@@ -2320,8 +2305,6 @@
   <string name="cd_imdb">IMDb</string>
   <string name="cd_open_discover">Άνοιγμα Ανακάλυψης</string>
   <string name="cd_voice_search">Φωνητική αναζήτηση</string>
-  <string name="cd_donation_qr">Κωδικός QR δωρεάς</string>
-  <string name="cd_contributor_qr">Κωδικός QR υποστήριξης συνεισφερόντων</string>
   <string name="cd_expand">Ανάπτυξη %1$s</string>
   <string name="cd_collapse">Σύμπτυξη %1$s</string>
   <string name="cd_qr_login">Κωδικός σύνδεσης QR</string>
@@ -2746,13 +2729,6 @@
   <string name="web_error_invalid_request_body">Μη έγκυρο σώμα αιτήματος</string>
   <!-- Subtitle preferred language fallback -->
   <string name="language_english">Αγγλικά</string>
-  <!-- Supporters / contributors / sponsors errors -->
-  <string name="contributors_error_load">Δεν ήταν δυνατή η φόρτωση των συντελεστών.</string>
-  <string name="contributors_error_api_not_configured">Το API συντελεστών δεν είναι ρυθμισμένο.</string>
-  <string name="contributors_error_api_http">Σφάλμα API συντελεστών: %1$d</string>
-  <!-- Contributor role badges -->
-  <string name="contributor_role_translator">Μεταφραστής</string>
-  <string name="contributor_role_maintainer">Συντηρητής</string>
   <!-- Network / safe API errors -->
   <string name="network_error_empty_response_body">Κενό σώμα απάντησης</string>
   <string name="network_error_unknown">Προέκυψε άγνωστο σφάλμα</string>

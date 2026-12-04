@@ -653,16 +653,6 @@
     <string name="action_back">Назад</string>
     <string name="action_close">Затвори</string>
     
-    <string name="cd_membership_qr">QR код на страницата за членство</string>
-    <string name="contributors_tab">Сътрудници</string>
-    <string name="contributors_loading">Зареждане на сътрудници от GitHub…</string>
-    <string name="contributors_empty">Все още не са намерени сътрудници.</string>
-    <string name="contributors_error_title">Не можаха да се заредят сътрудниците</string>
-    <string name="contributors_total_contributions">Общо %1$d приноса</string>
-    <string name="contributors_open_github">Отваряне на профил в GitHub</string>
-    <string name="contributors_show_kofi_qr">Показване на Ko-fi QR код</string>
-    <string name="contributors_hide_kofi_qr">Скриване на Ko-fi QR кода</string>
-    <string name="contributors_profile_unavailable">Връзката към профила в GitHub не е налична.</string>
     
     <string name="playback_section_player_title">Играч</string>
     <string name="playback_section_player_title_desc">Плейър по подразбиране, вътрешен енджин и резервно копие при грешка.</string>
@@ -1512,11 +1502,6 @@
     <string name="debug_account_tab_subtitle">Показване на раздела „Акаунт“ в навигацията „Настройки“</string>
     <string name="debug_sync_code_title">Характеристики на синхронизиращия код</string>
     <string name="debug_sync_code_subtitle">Показване на бутоните „Генериране/Въвеждане на код за синхронизация“ в настройките на акаунта</string>
-    <string name="debug_member_tier_title">Симулиране на ниво на поддръжник</string>
-    <string name="debug_member_tier_subtitle">Изберете нивото на потвърден поддръжник, върнато в тази дебъг компилация</string>
-    <string name="debug_member_tier_none">Няма</string>
-    <string name="debug_member_tier_one">Поддръжник</string>
-    <string name="debug_member_tier_two">Поддръжник+</string>
     <string name="debug_buffer_logs_title">Активиране на BUFFER Logs</string>
     <string name="debug_buffer_logs_subtitle">Изпращане на периодична диагностика на буфера на плейъра към logcat (по подразбиране е деактивирано)</string>
     <string name="debug_section_account">Акаунт</string>
@@ -2501,8 +2486,6 @@
     <string name="cd_open_discover">Отваряне на Discover</string>
     <string name="cd_clear_search">Изчистване на търсенето</string>
     <string name="cd_voice_search">Гласово търсене</string>
-    <string name="cd_donation_qr">QR код за дарение</string>
-    <string name="cd_contributor_qr">QR код за поддръжка на сътрудници</string>
     <string name="cd_expand">Разгъване на %1$s</string>
     <string name="cd_collapse">Свиване на %1$s</string>
     <string name="cd_qr_login">QR код за вход</string>
@@ -2991,14 +2974,7 @@
 <!-- Subtitle preferred language fallback --> 
     <string name="language_english">Английски</string>
 
-<!-- Supporters / contributors / sponsors errors --> 
-    <string name="contributors_error_load">Не може да се заредят сътрудниците.</string>
-    <string name="contributors_error_api_not_configured">API на сътрудниците не е конфигуриран.</string>
-    <string name="contributors_error_api_http">Грешка в API на сътрудниците: %1$d</string>
 
-<!-- Contributor role badges --> 
-    <string name="contributor_role_translator">Преводач</string>
-    <string name="contributor_role_maintainer">Поддържащ</string>
 
 <!-- Network / safe API errors --> 
     <string name="network_error_empty_response_body">Празно тяло на отговора</string>

@@ -656,16 +656,6 @@
     <string name="action_back">Voltar</string>
     <string name="action_close">Fechar</string>
 
-    <string name="cd_membership_qr">Código QR da página de subscrição</string>
-    <string name="contributors_tab">Colaboradores</string>
-    <string name="contributors_loading">A carregar colaboradores do GitHub…</string>
-    <string name="contributors_empty">Ainda não foram encontrados colaboradores.</string>
-    <string name="contributors_error_title">Não foi possível carregar os colaboradores</string>
-    <string name="contributors_total_contributions">%1$d contribuições no total</string>
-    <string name="contributors_open_github">Abrir perfil do GitHub</string>
-    <string name="contributors_show_kofi_qr">Mostrar QR do Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">Ocultar QR do Ko-fi</string>
-    <string name="contributors_profile_unavailable">Ligação para o perfil do GitHub indisponível.</string>
 
     <string name="playback_section_player_title">Leitor</string>
     <string name="playback_section_player_title_desc">Leitor predefinido, motor interno e alternativa em caso de erro.</string>
@@ -1589,11 +1579,6 @@
     <string name="debug_account_tab_subtitle">Mostrar o separador Conta na navegação das Definições</string>
     <string name="debug_sync_code_title">Funcionalidades de código de sincronização</string>
     <string name="debug_sync_code_subtitle">Mostrar botões para Gerar/Introduzir código de sincronização nas definições da Conta</string>
-    <string name="debug_member_tier_title">Simular nível de apoiante</string>
-    <string name="debug_member_tier_subtitle">Escolhe o nível de apoiante verificado devolvido nesta compilação de depuração</string>
-    <string name="debug_member_tier_none">Nenhum</string>
-    <string name="debug_member_tier_one">Apoiante</string>
-    <string name="debug_member_tier_two">Apoiante+</string>
     <string name="debug_buffer_logs_title">Ativar registos de BUFFER</string>
     <string name="debug_buffer_logs_subtitle">Emitir diagnósticos periódicos do buffer do leitor para o logcat (desativado por predefinição)</string>
     <string name="debug_section_account">Conta</string>
@@ -2597,8 +2582,6 @@
     <string name="cd_open_discover">Abrir descoberta</string>
     <string name="cd_clear_search">Limpar pesquisa</string>
     <string name="cd_voice_search">Pesquisa por voz</string>
-    <string name="cd_donation_qr">Código QR de donativo</string>
-    <string name="cd_contributor_qr">Código QR de apoio a colaborador</string>
     <string name="cd_expand">Expandir %1$s</string>
     <string name="cd_collapse">Recolher %1$s</string>
     <string name="cd_qr_login">Código de início de sessão por QR</string>
@@ -3087,14 +3070,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Inglês</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Não foi possível carregar os colaboradores.</string>
-    <string name="contributors_error_api_not_configured">A API de colaboradores não está configurada.</string>
-    <string name="contributors_error_api_http">Erro da API de colaboradores: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Tradutor</string>
-    <string name="contributor_role_maintainer">Responsável de manutenção</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Corpo da resposta vazio</string>

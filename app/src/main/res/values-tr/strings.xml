@@ -663,16 +663,6 @@
     <string name="action_close">Kapat</string>
 
     <!-- SupportersContributorsScreen -->
-    <string name="cd_membership_qr">Üyelik sayfası QR kodu</string>
-    <string name="contributors_tab">Katkıda Bulunanlar</string>
-    <string name="contributors_loading">GitHub katkıda bulunanları yükleniyor…</string>
-    <string name="contributors_empty">Şu an için katkıda bulunan kimse yok.</string>
-    <string name="contributors_error_title">Katkıda bulunanlar listesi yüklenemedi</string>
-    <string name="contributors_total_contributions">Toplam %1$d katkı</string>
-    <string name="contributors_open_github">GitHub Profiline Git</string>
-    <string name="contributors_show_kofi_qr">Ko-fi QR Kodunu Göster</string>
-    <string name="contributors_hide_kofi_qr">Ko-fi QR Kodunu Gizle</string>
-    <string name="contributors_profile_unavailable">Bu kişinin GitHub profiline ulaşılamıyor.</string>
     <string name="playback_section_player_title">Oynatıcı</string>
     <string name="playback_section_player_title_desc">Varsayılan oynatıcı, dahili motor ve hata durumunda alternatif oynatıcı.</string>
     <string name="playback_section_stream_selection">Yayın Seçimi</string>
@@ -1596,11 +1586,6 @@
     <string name="debug_account_tab_subtitle">Ayarlar gezintisinde Hesap sekmesini göster</string>
     <string name="debug_sync_code_title">Senkronizasyon Kodu Özellikleri</string>
     <string name="debug_sync_code_subtitle">Hesap ayarlarında Senkronizasyon Kodu Oluştur/Gir düğmelerini göster</string>
-    <string name="debug_member_tier_title">Destekçi Seviyesini Simüle Et</string>
-    <string name="debug_member_tier_subtitle">Bu hata ayıklama sürümünde döndürülen doğrulanmış destekçi seviyesini seçin</string>
-    <string name="debug_member_tier_none">Yok</string>
-    <string name="debug_member_tier_one">Destekçi</string>
-    <string name="debug_member_tier_two">Destekçi+</string>
     <string name="debug_buffer_logs_title">BUFFER Günlüklerini Etkinleştir</string>
     <string name="debug_buffer_logs_subtitle">Oynatıcı arabellek tanılamalarını düzenli olarak logcat\'e yazar (varsayılan olarak kapalıdır)</string>
     <string name="debug_section_account">Hesap</string>
@@ -2867,8 +2852,6 @@
     <string name="cd_open_discover">Keşfeti aç</string>
     <string name="cd_clear_search">Aramayı temizle</string>
     <string name="cd_voice_search">Sesli arama</string>
-    <string name="cd_donation_qr">Bağış QR kodu</string>
-    <string name="cd_contributor_qr">Katkıda bulunanlar için destek QR kodu</string>
     <string name="cd_expand">%1$s öğesini genişlet</string>
     <string name="cd_collapse">%1$s öğesini daralt</string>
     <string name="cd_qr_login">QR giriş kodu</string>
@@ -3404,12 +3387,6 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">İngilizce</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributor_role_translator">Çevirmen</string>
-    <string name="contributor_role_maintainer">Geliştirici</string>
-    <string name="contributors_error_load">Katkıda bulunanlar yüklenemedi.</string>
-    <string name="contributors_error_api_not_configured">Katkıda bulunanlar API\'si yapılandırılmamış.</string>
-    <string name="contributors_error_api_http">Katkıda bulunanlar API hatası: %1$d</string>
 
     <!-- Stream Throughput Speed & Chunk Diagnostic Test -->
     <string name="stream_test_section_header">Akış Performans Testi (Throughput)</string>

@@ -638,16 +638,6 @@
     <string name="action_back">Natrag</string>
     <string name="action_close">Zatvori</string>
 
-    <string name="cd_membership_qr">QR kôd stranice članstva</string>
-    <string name="contributors_tab">Suradnici</string>
-    <string name="contributors_loading">Učitavanje GitHub suradnika…</string>
-    <string name="contributors_empty">Još nisu pronađeni suradnici.</string>
-    <string name="contributors_error_title">Nije moguće učitati suradnike</string>
-    <string name="contributors_total_contributions">Ukupno doprinosa: %1$d</string>
-    <string name="contributors_open_github">Otvori GitHub profil</string>
-    <string name="contributors_show_kofi_qr">Prikaži Ko-fi QR</string>
-    <string name="contributors_hide_kofi_qr">Sakrij Ko-fi QR</string>
-    <string name="contributors_profile_unavailable">Poveznica na GitHub profil nije dostupna.</string>
 
     <string name="playback_section_player_title">Player</string>
     <string name="playback_section_player_title_desc">Zadani player, interni pogon i rezervna opcija pri pogrešci.</string>
@@ -1451,11 +1441,6 @@
     <string name="debug_account_tab_subtitle">Prikaži karticu Račun u navigaciji postavki</string>
     <string name="debug_sync_code_title">Značajke koda za sinkronizaciju</string>
     <string name="debug_sync_code_subtitle">Prikaži gumbe Generiraj/Unesi kôd za sinkronizaciju u postavkama računa</string>
-    <string name="debug_member_tier_title">Simuliraj razinu podupiratelja</string>
-    <string name="debug_member_tier_subtitle">Odaberi potvrđenu razinu podupiratelja koja se vraća u ovom debug buildu</string>
-    <string name="debug_member_tier_none">Nijedna</string>
-    <string name="debug_member_tier_one">Podupiratelj</string>
-    <string name="debug_member_tier_two">Podupiratelj+</string>
     <string name="debug_buffer_logs_title">Omogući BUFFER zapise</string>
     <string name="debug_buffer_logs_subtitle">Periodički ispisuj dijagnostiku međuspremnika playera u logcat (isključeno prema zadanim postavkama)</string>
     <string name="debug_section_account">Račun</string>
@@ -2408,8 +2393,6 @@
     <string name="cd_open_discover">Otvori Otkrij</string>
     <string name="cd_clear_search">Očisti pretraživanje</string>
     <string name="cd_voice_search">Glasovno pretraživanje</string>
-    <string name="cd_donation_qr">QR kôd za donaciju</string>
-    <string name="cd_contributor_qr">QR kôd za podršku suradniku</string>
     <string name="cd_expand">Proširi %1$s</string>
     <string name="cd_collapse">Sažmi %1$s</string>
     <string name="cd_qr_login">QR kôd za prijavu</string>
@@ -2899,13 +2882,8 @@
     <string name="language_english">Engleski</string>
 
     <!-- Pogreške podupiratelja / suradnika / sponzora -->
-    <string name="contributors_error_load">Nije moguće učitati suradnike.</string>
-    <string name="contributors_error_api_not_configured">API suradnika nije konfiguriran.</string>
-    <string name="contributors_error_api_http">Pogreška API-ja suradnika: %1$d</string>
 
     <!-- Oznake uloga suradnika -->
-    <string name="contributor_role_translator">Prevoditelj</string>
-    <string name="contributor_role_maintainer">Održavatelj</string>
 
     <!-- Mrežne / API pogreške -->
     <string name="network_error_empty_response_body">Prazno tijelo odgovora</string>

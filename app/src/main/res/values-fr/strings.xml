@@ -656,16 +656,6 @@
     <string name="action_back">Retour</string>
     <string name="action_close">Fermer</string>
 
-    <string name="cd_membership_qr">Code QR de la page d’adhésion</string>
-    <string name="contributors_tab">Contributeurs</string>
-    <string name="contributors_loading">Chargement des contributeurs GitHub…</string>
-    <string name="contributors_empty">Aucun contributeur trouvé pour le moment.</string>
-    <string name="contributors_error_title">Impossible de charger les contributeurs</string>
-    <string name="contributors_total_contributions">%1$d contributions au total</string>
-    <string name="contributors_open_github">Ouvrir le profil GitHub</string>
-    <string name="contributors_show_kofi_qr">Afficher le code QR Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">Masquer le code QR Ko-fi</string>
-    <string name="contributors_profile_unavailable">Lien du profil GitHub indisponible.</string>
 
     <string name="playback_section_player_title">Lecteur</string>
     <string name="playback_section_player_title_desc">Lecteur par défaut, moteur interne et repli en cas d’erreur.</string>
@@ -1589,11 +1579,6 @@
     <string name="debug_account_tab_subtitle">Afficher l’onglet Compte dans la navigation des paramètres</string>
     <string name="debug_sync_code_title">Fonctionnalités du code de synchronisation</string>
     <string name="debug_sync_code_subtitle">Afficher les boutons de génération et de saisie du code de synchronisation dans les paramètres du compte</string>
-    <string name="debug_member_tier_title">Simuler un niveau de supporter</string>
-    <string name="debug_member_tier_subtitle">Choisir le niveau de supporter vérifié renvoyé dans cette version de débogage</string>
-    <string name="debug_member_tier_none">Aucun</string>
-    <string name="debug_member_tier_one">Supporter</string>
-    <string name="debug_member_tier_two">Supporter+</string>
     <string name="debug_buffer_logs_title">Activer les journaux BUFFER</string>
     <string name="debug_buffer_logs_subtitle">Émettre périodiquement les diagnostics de la mémoire tampon du lecteur dans logcat (désactivé par défaut)</string>
     <string name="debug_section_account">Compte</string>
@@ -2597,8 +2582,6 @@
     <string name="cd_open_discover">Ouvrir Découvrir</string>
     <string name="cd_clear_search">Effacer la recherche</string>
     <string name="cd_voice_search">Recherche vocale</string>
-    <string name="cd_donation_qr">Code QR de don</string>
-    <string name="cd_contributor_qr">Code QR de soutien au contributeur</string>
     <string name="cd_expand">Développer %1$s</string>
     <string name="cd_collapse">Réduire %1$s</string>
     <string name="cd_qr_login">Code QR de connexion</string>
@@ -3087,14 +3070,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Anglais</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Impossible de charger les contributeurs.</string>
-    <string name="contributors_error_api_not_configured">L’API des contributeurs n’est pas configurée.</string>
-    <string name="contributors_error_api_http">Erreur de l’API des contributeurs&#160;: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Traducteur</string>
-    <string name="contributor_role_maintainer">Mainteneur</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Réponse vide</string>

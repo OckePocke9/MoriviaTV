@@ -659,16 +659,6 @@
     <string name="action_back">Back</string>
     <string name="action_close">Close</string>
 
-    <string name="cd_membership_qr">Membership page QR code</string>
-    <string name="contributors_tab">Contributors</string>
-    <string name="contributors_loading">Loading GitHub contributors…</string>
-    <string name="contributors_empty">No contributors found yet.</string>
-    <string name="contributors_error_title">Couldn’t load contributors</string>
-    <string name="contributors_total_contributions">%1$d total contributions</string>
-    <string name="contributors_open_github">Open GitHub Profile</string>
-    <string name="contributors_show_kofi_qr">Show Ko-fi QR</string>
-    <string name="contributors_hide_kofi_qr">Hide Ko-fi QR</string>
-    <string name="contributors_profile_unavailable">GitHub profile link unavailable.</string>
 
     <string name="playback_section_player_title">Player</string>
     <string name="playback_section_player_title_desc">Default player, internal engine and error fallback.</string>
@@ -1606,11 +1596,6 @@
     <string name="debug_account_tab_subtitle">Show the Account tab in Settings navigation</string>
     <string name="debug_sync_code_title">Sync Code Features</string>
     <string name="debug_sync_code_subtitle">Show Generate/Enter Sync Code buttons in Account settings</string>
-    <string name="debug_member_tier_title">Simulate Supporter Tier</string>
-    <string name="debug_member_tier_subtitle">Choose the verified supporter tier returned in this debug build</string>
-    <string name="debug_member_tier_none">None</string>
-    <string name="debug_member_tier_one">Supporter</string>
-    <string name="debug_member_tier_two">Supporter+</string>
     <string name="debug_buffer_logs_title">Enable BUFFER Logs</string>
     <string name="debug_buffer_logs_subtitle">Emit periodic player buffer diagnostics to logcat (disabled by default)</string>
     <string name="debug_section_account">Account</string>
@@ -2623,8 +2608,6 @@
     <string name="cd_open_discover">Open discover</string>
     <string name="cd_clear_search">Clear search</string>
     <string name="cd_voice_search">Voice search</string>
-    <string name="cd_donation_qr">Donation QR code</string>
-    <string name="cd_contributor_qr">Contributor support QR code</string>
     <string name="cd_expand">Expand %1$s</string>
     <string name="cd_collapse">Collapse %1$s</string>
     <string name="cd_qr_login">QR login code</string>
@@ -3124,14 +3107,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">English</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Unable to load contributors.</string>
-    <string name="contributors_error_api_not_configured">Contributors API is not configured.</string>
-    <string name="contributors_error_api_http">Contributors API error: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Translator</string>
-    <string name="contributor_role_maintainer">Maintainer</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Empty response body</string>

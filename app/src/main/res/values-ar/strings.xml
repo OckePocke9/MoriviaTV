@@ -551,16 +551,6 @@
     <string name="action_none">بدون</string>
     <string name="action_close">إغلاق</string>
 
-    <string name="cd_membership_qr">رمز QR لصفحة العضوية</string>
-    <string name="contributors_tab">المساهمون</string>
-    <string name="contributors_loading">جارٍ تحميل مساهمي GitHub…</string>
-    <string name="contributors_empty">لا يوجد مساهمون بعد.</string>
-    <string name="contributors_error_title">تعذّر تحميل قائمة المساهمين</string>
-    <string name="contributors_total_contributions">إجمالي المساهمات %1$d</string>
-    <string name="contributors_open_github">فتح الملف الشخصي على GitHub</string>
-    <string name="contributors_show_kofi_qr">إظهار رمز QR لـ Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">إخفاء رمز QR لـ Ko-fi</string>
-    <string name="contributors_profile_unavailable">رابط الملف الشخصي على GitHub غير متاح.</string>
     <string name="playback_section_player_title">المشغّل</string>
     <string name="playback_section_player_title_desc">المشغّل الافتراضي والمحرك الداخلي والبديل عند الخطأ.</string>
     <string name="playback_section_stream_selection">اختيار المصدر</string>
@@ -2309,8 +2299,6 @@
     <string name="cd_imdb">IMDb</string>
     <string name="cd_open_discover">فتح الاستكشاف</string>
     <string name="cd_voice_search">بحث صوتي</string>
-    <string name="cd_donation_qr">رمز QR للتبرع</string>
-    <string name="cd_contributor_qr">رمز QR لدعم المساهمين</string>
     <string name="cd_expand">توسيع %1$s</string>
     <string name="cd_collapse">طي %1$s</string>
     <string name="cd_qr_login">رمز QR لتسجيل الدخول</string>
@@ -2751,14 +2739,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">الإنجليزية</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">تعذر تحميل قائمة المساهمين.</string>
-    <string name="contributors_error_api_not_configured">لم يتم إعداد واجهة المساهمين البرمجية.</string>
-    <string name="contributors_error_api_http">خطأ في واجهة المساهمين البرمجية: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">مترجم</string>
-    <string name="contributor_role_maintainer">مشرف المشروع</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">جسم الاستجابة فارغ</string>
@@ -3007,11 +2988,6 @@
     <string name="custom_server_warning_public">يستخدم هذا الخادم اسم مضيف عام. لا يمكن للتطبيق التحقق من من يملكه أو يشغّله.</string>
     <string name="custom_server_warning_public_http">يستخدم هذا الخادم اسم مضيف عام وHTTP غير مشفر. قد تنكشف بيانات الاعتماد والبيانات المتزامنة أثناء النقل.</string>
     <string name="custom_server_warning_title">اتصل فقط بخادم تثق به</string>
-    <string name="debug_member_tier_none">لا شيء</string>
-    <string name="debug_member_tier_one">داعم</string>
-    <string name="debug_member_tier_subtitle">اختر مستوى الداعم الموثّق الذي تُرجعه نسخة التصحيح هذه</string>
-    <string name="debug_member_tier_title">محاكاة مستوى الداعم</string>
-    <string name="debug_member_tier_two">داعم+</string>
     <string name="debug_progress_indicator_default">افتراضي</string>
     <string name="debug_progress_indicator_large">كبير</string>
     <string name="debug_progress_indicator_small">صغير</string>

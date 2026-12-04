@@ -633,16 +633,6 @@
     <string name="action_back">返回</string>
     <string name="action_close">关闭</string>
 
-    <string name="cd_membership_qr">会员页面 QR 码</string>
-    <string name="contributors_tab">贡献者</string>
-    <string name="contributors_loading">正在加载 GitHub 贡献者…</string>
-    <string name="contributors_empty">尚未找到贡献者。</string>
-    <string name="contributors_error_title">无法加载贡献者</string>
-    <string name="contributors_total_contributions">共 %1$d 次贡献</string>
-    <string name="contributors_open_github">打开 GitHub 个人资料</string>
-    <string name="contributors_show_kofi_qr">显示 Ko-fi QR 码</string>
-    <string name="contributors_hide_kofi_qr">隐藏 Ko-fi QR 码</string>
-    <string name="contributors_profile_unavailable">GitHub 个人资料链接不可用。</string>
 
     <string name="playback_loading_overlay">加载覆盖层</string>
     <string name="playback_loading_overlay_sub">在出现第一个视频画面之前显示加载画面。</string>
@@ -1419,11 +1409,6 @@
     <string name="debug_account_tab_subtitle">在设置导航中显示账户标签</string>
     <string name="debug_sync_code_title">同步码功能</string>
     <string name="debug_sync_code_subtitle">在账户设置中显示「生成/输入同步码」按钮</string>
-    <string name="debug_member_tier_title">模拟支持者等级</string>
-    <string name="debug_member_tier_subtitle">选择此调试版本中返回的已验证支持者等级</string>
-    <string name="debug_member_tier_none">无</string>
-    <string name="debug_member_tier_one">支持者</string>
-    <string name="debug_member_tier_two">支持者+</string>
     <string name="debug_buffer_logs_title">启用 BUFFER 日志</string>
     <string name="debug_buffer_logs_subtitle">将周期性播放器缓冲诊断输出到 logcat (默认禁用)</string>
     <string name="debug_section_account">账户</string>
@@ -2367,8 +2352,6 @@
     <string name="cd_open_discover">打开发现</string>
     <string name="cd_clear_search">清除搜索</string>
     <string name="cd_voice_search">语音搜索</string>
-    <string name="cd_donation_qr">赞助 QR 码</string>
-    <string name="cd_contributor_qr">贡献者支持 QR 码</string>
     <string name="cd_expand">展开 %1$s</string>
     <string name="cd_collapse">折叠 %1$s</string>
     <string name="cd_qr_login">QR 码登录</string>
@@ -2853,13 +2836,8 @@
     <string name="language_english">英语</string>
 
     <!-- 支持者 / 贡献者 / 赞助商错误 -->
-    <string name="contributors_error_load">无法加载贡献者。</string>
-    <string name="contributors_error_api_not_configured">贡献者 API 未配置。</string>
-    <string name="contributors_error_api_http">贡献者 API 错误：%1$d</string>
 
     <!-- 贡献者角色徽章 -->
-    <string name="contributor_role_translator">翻译者</string>
-    <string name="contributor_role_maintainer">维护者</string>
 
     <!-- 网络 / 安全 API 错误 -->
     <string name="network_error_empty_response_body">空响应主体</string>

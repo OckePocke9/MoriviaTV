@@ -507,15 +507,6 @@
     <string name="action_none">Нічого</string>
     <string name="action_close">Закрити</string>
 
-    <string name="contributors_tab">Учасники</string>
-    <string name="contributors_loading">Завантаження учасників GitHub…</string>
-    <string name="contributors_empty">Поки що немає учасників.</string>
-    <string name="contributors_error_title">Не вдалося завантажити учасників</string>
-    <string name="contributors_total_contributions">Всього внесків: %1$d</string>
-    <string name="contributors_open_github">Відкрити профіль GitHub</string>
-    <string name="contributors_show_kofi_qr">Показати Ko-fi QR</string>
-    <string name="contributors_hide_kofi_qr">Приховати Ko-fi QR</string>
-    <string name="contributors_profile_unavailable">Посилання на профіль GitHub недоступне.</string>
 
     <string name="playback_loading_overlay">Екран завантаження</string>
     <string name="playback_loading_overlay_sub">Показувати екран завантаження до появи першого кадру відео.</string>
@@ -1950,8 +1941,6 @@
     <string name="cd_imdb">IMDb</string>
     <string name="cd_open_discover">Відкрити Навігатор</string>
     <string name="cd_voice_search">Голосовий пошук</string>
-    <string name="cd_donation_qr">QR-код для донату</string>
-    <string name="cd_contributor_qr">QR-код підтримки учасника</string>
     <string name="cd_expand">Розгорнути %1$s</string>
     <string name="cd_collapse">Згорнути %1$s</string>
     <string name="cd_qr_login">QR-код входу</string>
@@ -2386,14 +2375,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Англійська</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Не вдалося завантажити учасників.</string>
-    <string name="contributors_error_api_not_configured">API учасників не налаштовано.</string>
-    <string name="contributors_error_api_http">Помилка API учасників: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Перекладач</string>
-    <string name="contributor_role_maintainer">Мейнтейнер</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Порожнє тіло відповіді</string>

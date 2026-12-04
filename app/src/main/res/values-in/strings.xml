@@ -511,15 +511,6 @@
     <string name="action_close">Tutup</string>
 
     <!-- SupportersContributorsScreen -->
-    <string name="contributors_tab">Kontributor</string>
-    <string name="contributors_loading">Memuat kontributor GitHub…</string>
-    <string name="contributors_empty">Belum ada kontributor ditemukan.</string>
-    <string name="contributors_error_title">Tidak dapat memuat kontributor</string>
-    <string name="contributors_total_contributions">%1$d total kontribusi</string>
-    <string name="contributors_open_github">Buka Profil GitHub</string>
-    <string name="contributors_show_kofi_qr">Tampilkan QR Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">Sembunyikan QR Ko-fi</string>
-    <string name="contributors_profile_unavailable">Tautan profil GitHub tidak tersedia.</string>
 
     <!-- PlaybackSettingsSections -->
     <string name="playback_loading_overlay">Overlay Pemuatan</string>
@@ -1910,8 +1901,6 @@
     <string name="cd_imdb">IMDb</string>
     <string name="cd_open_discover">Buka penemuan</string>
     <string name="cd_voice_search">Pencarian suara</string>
-    <string name="cd_donation_qr">Kode QR donasi</string>
-    <string name="cd_contributor_qr">Kode QR dukungan kontributor</string>
     <string name="cd_expand">Luaskan %1$s</string>
     <string name="cd_collapse">Ciutkan %1$s</string>
     <string name="cd_qr_login">Kode login QR</string>
@@ -2347,14 +2336,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Inggris</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Tidak dapat memuat kontributor.</string>
-    <string name="contributors_error_api_not_configured">API Kontributor belum dikonfigurasi.</string>
-    <string name="contributors_error_api_http">Error API Kontributor: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Penerjemah</string>
-    <string name="contributor_role_maintainer">Pemelihara</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Isi respons kosong</string>
@@ -2561,7 +2543,6 @@
     <string name="confirm_exit_toast">Tekan kembali lagi untuk keluar</string>
     <string name="action_switch">Ganti</string>
     <string name="action_back">Kembali</string>
-    <string name="cd_membership_qr">Kode QR halaman keanggotaan</string>
     <string name="playback_section_player_title">Pemutar</string>
     <string name="playback_section_player_title_desc">Pemutar default, mesin internal, dan fallback error.</string>
     <string name="playback_section_stream_selection">Pemilihan Stream</string>
@@ -2887,11 +2868,6 @@
     <string name="debug_progress_indicator_small">Kecil</string>
     <string name="debug_progress_indicator_default">Default</string>
     <string name="debug_progress_indicator_large">Besar</string>
-    <string name="debug_member_tier_title">Simulasikan Tingkat Pendukung</string>
-    <string name="debug_member_tier_subtitle">Pilih tingkat pendukung terverifikasi yang dikembalikan pada build debug ini</string>
-    <string name="debug_member_tier_none">Tidak ada</string>
-    <string name="debug_member_tier_one">Pendukung</string>
-    <string name="debug_member_tier_two">Pendukung+</string>
     <string name="debug_buffer_logs_title">Aktifkan Log BUFFER</string>
     <string name="debug_buffer_logs_subtitle">Keluarkan diagnostik buffer pemutar secara berkala ke logcat (nonaktif secara default)</string>
     <string name="profile_editor_tab_avatar">Avatar</string>

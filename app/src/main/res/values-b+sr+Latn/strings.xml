@@ -631,16 +631,6 @@
     <string name="action_back">Nazad</string>
     <string name="action_close">Zatvori</string>
 
-    <string name="cd_membership_qr">QR kod stranice članstva</string>
-    <string name="contributors_tab">Saradnici</string>
-    <string name="contributors_loading">Učitavanje GitHub saradnika…</string>
-    <string name="contributors_empty">Još nema pronađenih saradnika.</string>
-    <string name="contributors_error_title">Učitavanje saradnika nije uspelo</string>
-    <string name="contributors_total_contributions">%1$d ukupno doprinosa</string>
-    <string name="contributors_open_github">Otvori GitHub profil</string>
-    <string name="contributors_show_kofi_qr">Prikaži Ko-fi QR</string>
-    <string name="contributors_hide_kofi_qr">Sakrij Ko-fi QR</string>
-    <string name="contributors_profile_unavailable">Veza za GitHub profil je nedostupna.</string>
 
     <string name="playback_loading_overlay">Preklop učitavanja</string>
     <string name="playback_loading_overlay_sub">Prikazuj ekran za učitavanje dok se ne pojavi prvi kadar videa.</string>
@@ -1364,11 +1354,6 @@
     <string name="debug_account_tab_subtitle">Prikaži karticu Nalog u navigaciji podešavanja</string>
     <string name="debug_sync_code_title">Funkcije koda za sinhronizaciju</string>
     <string name="debug_sync_code_subtitle">Prikaži dugmad Generiši/Unesi kod za sinhronizaciju u podešavanjima Naloga</string>
-    <string name="debug_member_tier_title">Simuliraj nivo podržavaoca</string>
-    <string name="debug_member_tier_subtitle">Izaberite verifikovani nivo podržavaoca vraćen u ovoj verziji za otklanjanje grešaka</string>
-    <string name="debug_member_tier_none">Nijedan</string>
-    <string name="debug_member_tier_one">Podrška</string>
-    <string name="debug_member_tier_two">Podrška+</string>
     <string name="debug_buffer_logs_title">Omogući BUFFER dnevnike</string>
     <string name="debug_buffer_logs_subtitle">Emituj povremenu dijagnostiku bafera plejera u logcat (onemogućeno po podrazumevanoj vrednosti)</string>
     <string name="debug_section_account">Nalog</string>
@@ -2313,8 +2298,6 @@
     <string name="cd_open_discover">Otvori sekciju Otkrijte</string>
     <string name="cd_clear_search">Očisti pretragu</string>
     <string name="cd_voice_search">Glasovna pretraga</string>
-    <string name="cd_donation_qr">QR kod za donaciju</string>
-    <string name="cd_contributor_qr">QR kod za podršku saradnicima</string>
     <string name="cd_expand">Proširi %1$s</string>
     <string name="cd_collapse">Skupi %1$s</string>
     <string name="cd_qr_login">QR kod za prijavu</string>
@@ -2798,14 +2781,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Engleski</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Učitavanje saradnika nije uspelo.</string>
-    <string name="contributors_error_api_not_configured">API za saradnike nije podešen.</string>
-    <string name="contributors_error_api_http">Greška API-ja za saradnike: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Prevodilac</string>
-    <string name="contributor_role_maintainer">Održavalac</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Prazno telo odgovora</string>

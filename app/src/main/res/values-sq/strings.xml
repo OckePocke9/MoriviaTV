@@ -559,15 +559,6 @@
     <string name="action_none">Asnjë</string>
     <string name="action_back">Kthehu</string>
     <string name="action_close">Mbyll</string>
-    <string name="contributors_tab">Kontribuesit</string>
-    <string name="contributors_loading">Duke ngarkuar kontribuesit e GitHub…</string>
-    <string name="contributors_empty">Ende nuk u gjetën kontribues.</string>
-    <string name="contributors_error_title">Nuk mund të ngarkohen kontribuesit</string>
-    <string name="contributors_total_contributions">%1$d kontribute gjithsej</string>
-    <string name="contributors_open_github">Hap profilin në GitHub</string>
-    <string name="contributors_show_kofi_qr">Shfaq QR-në e Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">Fshih QR-në e Ko-fi</string>
-    <string name="contributors_profile_unavailable">Lidhja e profilit GitHub nuk është e disponueshme.</string>
     <string name="playback_loading_overlay">Mbivendosja e ngarkimit</string>
     <string name="playback_loading_overlay_sub">Shfaq ekranin e ngarkimit derisa të shfaqet kuadri i parë i videos.</string>
     <string name="playback_pause_overlay">Mbivendosja e pauzës</string>
@@ -1260,11 +1251,6 @@
     <string name="debug_account_tab_subtitle">Shfaq skedën Llogaria në navigimin e Cilësimeve</string>
     <string name="debug_sync_code_title">Veçoritë e kodit të sinkronizimit</string>
     <string name="debug_sync_code_subtitle">Shfaq butonat Gjenero/Shkruaj kodin e sinkronizimit te cilësimet e Llogarisë</string>
-    <string name="debug_member_tier_title">Simulo nivelin e mbështetësit</string>
-    <string name="debug_member_tier_subtitle">Zgjidh nivelin e verifikuar të mbështetësit që kthehet në këtë build debug</string>
-    <string name="debug_member_tier_none">Asnjë</string>
-    <string name="debug_member_tier_one">Mbështetës</string>
-    <string name="debug_member_tier_two">Mbështetës+</string>
     <string name="debug_buffer_logs_title">Aktivizo regjistrat BUFFER</string>
     <string name="debug_buffer_logs_subtitle">Shkruaj periodikisht diagnostikime të buffer-it të luajtësit në logcat (çaktivizuar si parazgjedhje)</string>
     <string name="debug_section_account">Llogaria</string>
@@ -2098,8 +2084,6 @@
     <string name="cd_open_discover">Hap Zbulo</string>
     <string name="cd_clear_search">Pastro kërkimin</string>
     <string name="cd_voice_search">Kërkimi me zë</string>
-    <string name="cd_donation_qr">Kodi QR i donacionit</string>
-    <string name="cd_contributor_qr">Kodi QR për mbështetjen e kontribuesit</string>
     <string name="cd_expand">Zgjero %1$s</string>
     <string name="cd_collapse">Palos %1$s</string>
     <string name="cd_qr_login">Kodi i hyrjes QR</string>
@@ -2567,13 +2551,6 @@
     <string name="web_error_invalid_request_body">Trup kërkese i pavlefshëm</string>
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Anglisht</string>
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Nuk mund të ngarkohen kontribuesit.</string>
-    <string name="contributors_error_api_not_configured">API-ja e kontribuesve nuk është konfiguruar.</string>
-    <string name="contributors_error_api_http">Gabim i API-së së kontribuesve: %1$d</string>
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Përkthyes</string>
-    <string name="contributor_role_maintainer">Mirëmbajtës</string>
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Trup përgjigjeje bosh</string>
     <string name="network_error_unknown">Ndodhi një gabim i panjohur</string>

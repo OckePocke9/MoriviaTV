@@ -653,16 +653,6 @@
     <string name="action_back">Terug</string>
     <string name="action_close">Sluiten</string>
 
-    <string name="cd_membership_qr">QR-code van de lidmaatschapspagina</string>
-    <string name="contributors_tab">Bijdragers</string>
-    <string name="contributors_loading">GitHub-bijdragers laden…</string>
-    <string name="contributors_empty">Nog geen bijdragers gevonden.</string>
-    <string name="contributors_error_title">Kon bijdragers niet laden</string>
-    <string name="contributors_total_contributions">%1$d bijdragen in totaal</string>
-    <string name="contributors_open_github">GitHub-profiel openen</string>
-    <string name="contributors_show_kofi_qr">Ko-fi-QR tonen</string>
-    <string name="contributors_hide_kofi_qr">Ko-fi-QR verbergen</string>
-    <string name="contributors_profile_unavailable">Link naar GitHub-profiel niet beschikbaar.</string>
     <string name="playback_section_player_title">Speler</string>
     <string name="playback_section_player_title_desc">Standaardspeler, interne engine en terugval bij fouten.</string>
     <string name="playback_section_stream_selection">Streamselectie</string>
@@ -1515,11 +1505,6 @@
     <string name="debug_account_tab_subtitle">Toon het tabblad Account in de instellingennavigatie</string>
     <string name="debug_sync_code_title">Functies voor synchronisatiecode</string>
     <string name="debug_sync_code_subtitle">Toon de knoppen Synchronisatiecode genereren en invoeren in de accountinstellingen</string>
-    <string name="debug_member_tier_title">Ondersteunersniveau simuleren</string>
-    <string name="debug_member_tier_subtitle">Kies het geverifieerde ondersteunersniveau dat in deze debugbuild wordt geretourneerd</string>
-    <string name="debug_member_tier_none">Geen</string>
-    <string name="debug_member_tier_one">Ondersteuner</string>
-    <string name="debug_member_tier_two">Ondersteuner+</string>
     <string name="debug_buffer_logs_title">BUFFER-logs inschakelen</string>
     <string name="debug_buffer_logs_subtitle">Stuur periodiek bufferdiagnostiek van de speler naar logcat (standaard uitgeschakeld)</string>
     <string name="debug_section_account">Account</string>
@@ -2510,8 +2495,6 @@
     <string name="cd_open_discover">Ontdekken openen</string>
     <string name="cd_clear_search">Zoekopdracht wissen</string>
     <string name="cd_voice_search">Spraakzoeken</string>
-    <string name="cd_donation_qr">QR-code voor donaties</string>
-    <string name="cd_contributor_qr">QR-code om bijdragers te steunen</string>
     <string name="cd_expand">%1$s uitvouwen</string>
     <string name="cd_collapse">%1$s samenvouwen</string>
     <string name="cd_qr_login">QR-aanmeldcode</string>
@@ -3000,14 +2983,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Engels</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Kan de bijdragers niet laden.</string>
-    <string name="contributors_error_api_not_configured">De bijdragers-API is niet geconfigureerd.</string>
-    <string name="contributors_error_api_http">Fout in de bijdragers-API: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Vertaler</string>
-    <string name="contributor_role_maintainer">Beheerder</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Lege antwoordinhoud</string>

@@ -654,16 +654,6 @@
     <string name="action_back">戻る</string>
     <string name="action_close">閉じる</string>
 
-    <string name="cd_membership_qr">メンバーシップページのQRコード</string>
-    <string name="contributors_tab">貢献者</string>
-    <string name="contributors_loading">GitHub貢献者を読み込み中…</string>
-    <string name="contributors_empty">まだ貢献者が見つかりません</string>
-    <string name="contributors_error_title">貢献者を読み込めませんでした</string>
-    <string name="contributors_total_contributions">合計%1$d件の貢献</string>
-    <string name="contributors_open_github">GitHubプロフィールを開く</string>
-    <string name="contributors_show_kofi_qr">Ko-fi QRを表示</string>
-    <string name="contributors_hide_kofi_qr">Ko-fi QRを非表示</string>
-    <string name="contributors_profile_unavailable">GitHubプロフィールリンクは利用できません</string>
 
     <string name="playback_section_player_title">プレーヤー</string>
     <string name="playback_section_player_title_desc">デフォルトプレーヤー、内部エンジン、エラーフォールバック。</string>
@@ -1535,11 +1525,6 @@
     <string name="debug_account_tab_subtitle">設定ナビゲーションにアカウントタブを表示</string>
     <string name="debug_sync_code_title">同期コード機能</string>
     <string name="debug_sync_code_subtitle">アカウント設定に同期コードの生成/入力ボタンを表示</string>
-    <string name="debug_member_tier_title">サポーター階層をシミュレート</string>
-    <string name="debug_member_tier_subtitle">このデバッグビルドで返される検証済みサポーター階層を選択</string>
-    <string name="debug_member_tier_none">なし</string>
-    <string name="debug_member_tier_one">サポーター</string>
-    <string name="debug_member_tier_two">サポーター+</string>
     <string name="debug_buffer_logs_title">BUFFERログを有効にする</string>
     <string name="debug_buffer_logs_subtitle">プレーヤーバッファ診断をlogcatに定期的に出力します(デフォルト無効)</string>
     <string name="debug_section_account">アカウント</string>
@@ -2530,8 +2515,6 @@
     <string name="cd_open_discover">ディスカバーを開く</string>
     <string name="cd_clear_search">検索をクリア</string>
     <string name="cd_voice_search">音声検索</string>
-    <string name="cd_donation_qr">寄付QRコード</string>
-    <string name="cd_contributor_qr">貢献者サポートQRコード</string>
     <string name="cd_expand">%1$sを展開</string>
     <string name="cd_collapse">%1$sを折りたたむ</string>
     <string name="cd_qr_login">QRログインコード</string>
@@ -3020,14 +3003,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">英語</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">貢献者を読み込めませんでした。</string>
-    <string name="contributors_error_api_not_configured">貢献者APIが設定されていません。</string>
-    <string name="contributors_error_api_http">貢献者APIエラー: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">翻訳者</string>
-    <string name="contributor_role_maintainer">メンテナー</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">空の応答本文</string>

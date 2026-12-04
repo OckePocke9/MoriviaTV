@@ -1635,8 +1635,6 @@
     <string name="cd_imdb">IMDb</string>
     <string name="cd_open_discover">Odpri odkrivanje</string>
     <string name="cd_voice_search">Glasovno iskanje</string>
-    <string name="cd_donation_qr">QR koda za donacijo</string>
-    <string name="cd_contributor_qr">QR koda za podporo sodelavcem</string>
     <string name="cd_expand">Razširi %1$s</string>
     <string name="cd_collapse">Strni %1$s</string>
     <string name="cd_qr_login">QR koda za prijavo</string>
@@ -2080,7 +2078,6 @@
     <string name="contributors_error_api_http">Napaka API-ja za sodelavce: %1$d</string>
       
     <!-- Contributor role badges -->    
-    <string name="contributor_role_translator">Prevajalec</string>
     <string name="contributor_role_maintainer">Vzdrževalec</string>
 
     <!-- Network / safe API errors -->    

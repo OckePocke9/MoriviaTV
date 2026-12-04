@@ -653,16 +653,6 @@
     <string name="action_back">Vissza</string>
     <string name="action_close">Bezárás</string>
 
-    <string name="cd_membership_qr">A tagsági oldal QR-kódja</string>
-    <string name="contributors_tab">Közreműködők</string>
-    <string name="contributors_loading">GitHub közreműködők betöltése\u2026</string>
-    <string name="contributors_empty">Még nincsenek közreműködők.</string>
-    <string name="contributors_error_title">A közreműködők betöltése sikertelen</string>
-    <string name="contributors_total_contributions">Összesen %1$d hozzájárulás</string>
-    <string name="contributors_open_github">GitHub profil megnyitása</string>
-    <string name="contributors_show_kofi_qr">Ko-fi QR-kód megjelenítése</string>
-    <string name="contributors_hide_kofi_qr">Ko-fi QR-kód elrejtése</string>
-    <string name="contributors_profile_unavailable">A GitHub profil linkje nem érhető el.</string>
     <string name="playback_section_player_title">Lejátszó</string>
     <string name="playback_section_player_title_desc">Alapértelmezett lejátszó, belső lejátszómotor és váltás hiba esetén.</string>
     <string name="playback_section_stream_selection">Stream kiválasztása</string>
@@ -1529,11 +1519,6 @@
     <string name="debug_account_tab_subtitle">Fiók fül megjelenítése a navigációs beállításoknál</string>
     <string name="debug_sync_code_title">Szinkronizációs kód funkciók</string>
     <string name="debug_sync_code_subtitle">Szinkronizációs kód generálása/megadása gombok a fiókbeállításoknál</string>
-    <string name="debug_member_tier_title">Támogatói szint szimulálása</string>
-    <string name="debug_member_tier_subtitle">Válaszd ki, milyen ellenőrzött támogatói szintet adjon vissza ez a debug build</string>
-    <string name="debug_member_tier_none">Nincs</string>
-    <string name="debug_member_tier_one">Támogató</string>
-    <string name="debug_member_tier_two">Támogató+</string>
     <string name="debug_buffer_logs_title">BUFFER naplók engedélyezése</string>
     <string name="debug_buffer_logs_subtitle">Időszakos lejátszó puffer diagnosztika küldése a logcat-be (alapértelmezés szerint kikapcsolva)</string>
     <string name="debug_section_account">Fiók</string>
@@ -2524,8 +2509,6 @@
     <string name="cd_open_discover">Felfedezés megnyitása</string>
     <string name="cd_clear_search">Keresés törlése</string>
     <string name="cd_voice_search">Hangalapú keresés</string>
-    <string name="cd_donation_qr">Támogatási QR-kód</string>
-    <string name="cd_contributor_qr">Közreműködői támogatási QR-kód</string>
     <string name="cd_expand">Kibontás: %1$s</string>
     <string name="cd_collapse">Összecsukás: %1$s</string>
     <string name="cd_qr_login">QR-kódos bejelentkezés</string>
@@ -3026,14 +3009,7 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Angol</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">A közreműködők betöltése sikertelen.</string>
-    <string name="contributors_error_api_not_configured">A közreműködők API nincs konfigurálva.</string>
-    <string name="contributors_error_api_http">Közreműködők API hiba: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Fordító</string>
-    <string name="contributor_role_maintainer">Karbantartó</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Üres választörzs</string>

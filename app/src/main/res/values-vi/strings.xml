@@ -656,16 +656,6 @@
     <string name="action_back">Quay lại</string>
     <string name="action_close">Đóng</string>
 
-    <string name="cd_membership_qr">Mã QR của trang gói thành viên</string>
-    <string name="contributors_tab">Người đóng góp</string>
-    <string name="contributors_loading">Đang tải danh sách người đóng góp trên GitHub…</string>
-    <string name="contributors_empty">Không tìm thấy người đóng góp nào.</string>
-    <string name="contributors_error_title">Không thể tải danh sách người đóng góp</string>
-    <string name="contributors_total_contributions">Tổng cộng %1$d lượt đóng góp</string>
-    <string name="contributors_open_github">Mở hồ sơ GitHub</string>
-    <string name="contributors_show_kofi_qr">Hiển thị mã QR Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">Ẩn mã QR Ko-fi</string>
-    <string name="contributors_profile_unavailable">Liên kết hồ sơ GitHub không có sẵn.</string>
 
     <string name="playback_section_player_title">Trình phát</string>
     <string name="playback_section_player_title_desc">Trình phát mặc định, lõi bên trong và xử lý khi có lỗi.</string>
@@ -1598,11 +1588,6 @@
     <string name="debug_account_tab_subtitle">Hiển thị thẻ Tài khoản trong Cài đặt điều hướng</string>
     <string name="debug_sync_code_title">Tính năng mã đồng bộ</string>
     <string name="debug_sync_code_subtitle">Hiển thị nút Tạo/Nhập mã đồng bộ trong cài đặt Tài khoản</string>
-    <string name="debug_member_tier_title">Mô phỏng cấp người tài trợ</string>
-    <string name="debug_member_tier_subtitle">Chọn cấp người tài trợ đã xác thực được trả về trong bản dựng gỡ lỗi này</string>
-    <string name="debug_member_tier_none">Không có</string>
-    <string name="debug_member_tier_one">Người tài trợ</string>
-    <string name="debug_member_tier_two">Người tài trợ cao cấp</string>
     <string name="debug_buffer_logs_title">Bật nhật ký BỘ ĐỆM</string>
     <string name="debug_buffer_logs_subtitle">Ghi định kỳ thông tin chẩn đoán bộ đệm của trình phát vào logcat (đã tắt theo mặc định)</string>
     <string name="debug_section_account">Tài khoản</string>
@@ -2606,8 +2591,6 @@
     <string name="cd_open_discover">Mở mục khám phá</string>
     <string name="cd_clear_search">Xóa tìm kiếm</string>
     <string name="cd_voice_search">Tìm kiếm bằng giọng nói</string>
-    <string name="cd_donation_qr">Mã QR quyên góp</string>
-    <string name="cd_contributor_qr">Mã QR ủng hộ người đóng góp</string>
     <string name="cd_expand">Mở rộng %1$s</string>
     <string name="cd_collapse">Thu gọn %1$s</string>
     <string name="cd_qr_login">Mã QR đăng nhập</string>
@@ -3096,14 +3079,7 @@
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Tiếng Anh</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">Không thể tải danh sách người đóng góp</string>
-    <string name="contributors_error_api_not_configured">API người đóng góp chưa được cấu hình.</string>
-    <string name="contributors_error_api_http">Lỗi API người đóng góp: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Người dịch</string>
-    <string name="contributor_role_maintainer">Người bảo trì</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Nội dung phản hồi trống</string>

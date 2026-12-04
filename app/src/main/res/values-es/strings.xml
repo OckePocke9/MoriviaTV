@@ -657,16 +657,6 @@
     <string name="action_back">Atrás</string>
     <string name="action_close">Cerrar</string>
 
-    <string name="cd_membership_qr">Código QR de la página de membresía</string>
-    <string name="contributors_tab">Colaboradores</string>
-    <string name="contributors_loading">Cargando colaboradores de GitHub…</string>
-    <string name="contributors_empty">Sin colaboradores encontrados aún.</string>
-    <string name="contributors_error_title">No se pudo cargar colaboradores</string>
-    <string name="contributors_total_contributions">%1$d aportaciones totales</string>
-    <string name="contributors_open_github">Abrir perfil de GitHub</string>
-    <string name="contributors_show_kofi_qr">Mostrar QR de Ko-fi</string>
-    <string name="contributors_hide_kofi_qr">Ocultar QR de Ko-fi</string>
-    <string name="contributors_profile_unavailable">Enlace de perfil de GitHub no disponible.</string>
 
     <string name="playback_section_player_title">Reproductor</string>
     <string name="playback_section_player_title_desc">Reproductor predeterminado, motor interno y alternativa en caso de errores.</string>
@@ -1528,11 +1518,6 @@
     <string name="debug_account_tab_subtitle">Mostrar la pestaña Cuenta en navegación de configuración</string>
     <string name="debug_sync_code_title">Características de código de sincronización</string>
     <string name="debug_sync_code_subtitle">Mostrar botones de generar/introducir código de sincronización en configuración de cuenta</string>
-    <string name="debug_member_tier_title">Simular nivel de apoyador</string>
-    <string name="debug_member_tier_subtitle">Elige el nivel de apoyador verificado devuelto en esta compilación de depuración</string>
-    <string name="debug_member_tier_none">Ninguno</string>
-    <string name="debug_member_tier_one">Apoyador</string>
-    <string name="debug_member_tier_two">Apoyador+</string>
     <string name="debug_buffer_logs_title">Habilitar registros de BUFFER</string>
     <string name="debug_buffer_logs_subtitle">Emite diagnósticos periódicos del búfer del reproductor en logcat (deshabilitado por defecto)</string>
     <string name="debug_section_account">Cuenta</string>
@@ -2525,8 +2510,6 @@ Utilizas esta función bajo tu entera responsabilidad. P2P se puede desactivar e
     <string name="cd_open_discover">Abrir descubrir</string>
     <string name="cd_clear_search">Limpiar búsqueda</string>
     <string name="cd_voice_search">Búsqueda por voz</string>
-    <string name="cd_donation_qr">Código QR de donación</string>
-    <string name="cd_contributor_qr">Código QR de apoyo de colaborador</string>
     <string name="cd_expand">Expandir %1$s</string>
     <string name="cd_collapse">Contraer %1$s</string>
     <string name="cd_qr_login">Código QR de inicio de sesión</string>
@@ -3015,14 +2998,7 @@ Utilizas esta función bajo tu entera responsabilidad. P2P se puede desactivar e
     <!-- Subtitle preferred language fallback -->
     <string name="language_english">Inglés</string>
 
-    <!-- Supporters / contributors / sponsors errors -->
-    <string name="contributors_error_load">No se pudieron cargar los colaboradores.</string>
-    <string name="contributors_error_api_not_configured">La API de colaboradores no está configurada.</string>
-    <string name="contributors_error_api_http">Error de la API de colaboradores: %1$d</string>
 
-    <!-- Contributor role badges -->
-    <string name="contributor_role_translator">Traductor</string>
-    <string name="contributor_role_maintainer">Mantenedor</string>
 
     <!-- Network / safe API errors -->
     <string name="network_error_empty_response_body">Cuerpo de respuesta vacío</string>
