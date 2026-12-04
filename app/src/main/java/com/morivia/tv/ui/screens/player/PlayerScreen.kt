@@ -3365,9 +3365,9 @@ private fun ControlButton(
             },
         colors = IconButtonDefaults.colors(
             containerColor = Color.Transparent,
-            focusedContainerColor = Color.White,
+            focusedContainerColor = MoriviaTheme.colors.Secondary,
             contentColor = contentColor,
-            focusedContentColor = Color.Black
+            focusedContentColor = MoriviaTheme.colors.OnSecondary
         ),
         shape = IconButtonDefaults.shape(shape = CircleShape)
     ) {
@@ -4251,10 +4251,10 @@ internal fun PlayerOverlayButton(
         enabled = enabled,
         modifier = modifier,
         colors = ButtonDefaults.colors(
-            containerColor = if (primary) Color.White else MoriviaTheme.colors.BackgroundCard,
-            focusedContainerColor = if (primary) Color.White else MoriviaTheme.colors.Secondary,
-            contentColor = if (primary) Color.Black else MoriviaTheme.colors.TextPrimary,
-            focusedContentColor = if (primary) Color.Black else MoriviaTheme.colors.OnSecondary
+            containerColor = if (primary) MoriviaTheme.colors.Secondary else MoriviaTheme.colors.BackgroundCard,
+            focusedContainerColor = MoriviaTheme.colors.Secondary,
+            contentColor = if (primary) MoriviaTheme.colors.OnSecondary else MoriviaTheme.colors.TextPrimary,
+            focusedContentColor = MoriviaTheme.colors.OnSecondary
         ),
         shape = ButtonDefaults.shape(shape = shape),
         border = ButtonDefaults.border(

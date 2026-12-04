@@ -467,10 +467,10 @@ internal fun PlayButton(
                 }
             ),
         colors = ButtonDefaults.colors(
-            containerColor = androidx.compose.ui.graphics.Color.White,
-            focusedContainerColor = androidx.compose.ui.graphics.Color.White,
-            contentColor = androidx.compose.ui.graphics.Color.Black,
-            focusedContentColor = androidx.compose.ui.graphics.Color.Black
+            containerColor = MoriviaTheme.colors.Secondary,
+            focusedContainerColor = MoriviaTheme.colors.Secondary,
+            contentColor = MoriviaTheme.colors.OnSecondary,
+            focusedContentColor = MoriviaTheme.colors.OnSecondary
         ),
         shape = ButtonDefaults.shape(
             shape = RoundedCornerShape(MoriviaTheme.spacing.xxl)
