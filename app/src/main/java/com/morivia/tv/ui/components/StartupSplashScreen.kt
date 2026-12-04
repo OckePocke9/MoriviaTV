@@ -64,8 +64,8 @@ fun StartupSplashScreen(
                 contentScale = ContentScale.Crop
             )
         } else if (!skipGradient) {
-            val baseBg = Color(0xFF121212)
-            val baseBgElevated = MoriviaPrimitives.neutral875
+            val baseBg = MoriviaPrimitives.moriviaNight950
+            val baseBgElevated = MoriviaPrimitives.moriviaNight875
             val gradientTop = lerp(baseBgElevated, avatarColor, 0.3f)
             val gradientMid = lerp(baseBg, avatarColor, 0.14f)
             val halfFadeStrong = avatarColor.copy(alpha = 0.26f)

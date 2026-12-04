@@ -834,8 +834,8 @@ private fun ProfileSelectionBackground(
     )
     // Use fixed dark colors so the gradient is consistent.
     // Otherwise, profile selector and splash screen needs to know about user template
-    val baseBg = Color(0xFF121212)
-    val baseBgElevated = MoriviaPrimitives.neutral875
+    val baseBg = MoriviaPrimitives.moriviaNight950
+    val baseBgElevated = MoriviaPrimitives.moriviaNight875
     val gradientTop = lerp(baseBgElevated, animatedAvatarColor, 0.3f)
     val gradientMid = lerp(baseBg, animatedAvatarColor, 0.14f)
     val halfFadeStrong = animatedAvatarColor.copy(alpha = 0.26f)
@@ -1228,7 +1228,7 @@ private fun ProfileCard(
                         .offset(x = MoriviaTheme.spacing.xxs, y = MoriviaTheme.spacing.hairline)
                         .size(if (compact) 22.dp else 26.dp)
                         .clip(CircleShape)
-                        .background(Color(0xFFFFB300), CircleShape)
+                        .background(MoriviaTheme.colors.Secondary, CircleShape)
                         .border(
                             width = MoriviaTheme.spacing.xxs,
                             color = MoriviaTheme.colors.Background,
@@ -1238,7 +1238,7 @@ private fun ProfileCard(
                 ) {
                     Text(
                         text = "\u2605",
-                        color = Color.White,
+                        color = MoriviaTheme.colors.OnSecondary,
                         fontSize = if (compact) 12.sp else 14.sp,
                         fontWeight = FontWeight.Bold,
                         textAlign = TextAlign.Center
@@ -1276,7 +1276,7 @@ private fun ProfileCard(
             if (profile.isPrimary) {
                 Text(
                     text = stringResource(R.string.profile_selection_primary_badge),
-                    color = Color(0xFFFFB300),
+                    color = MoriviaTheme.colors.Secondary,
                     fontSize = 11.sp,
                     fontWeight = FontWeight.SemiBold,
                     letterSpacing = 0.8.sp

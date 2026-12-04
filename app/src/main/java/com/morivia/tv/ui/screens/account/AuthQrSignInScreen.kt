@@ -2,6 +2,7 @@
 
 package com.morivia.tv.ui.screens.account
 
+import com.morivia.tv.ui.theme.MoriviaPrimitives
 import com.morivia.tv.ui.theme.MoriviaTheme
 
 import android.content.Intent
@@ -50,6 +51,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -79,8 +81,8 @@ import kotlin.math.cos
 import kotlin.math.sin
 import kotlinx.coroutines.delay
 
-private val AuthTextPrimary = Color(0xFFF5F7F8)
-private val AuthTextSecondary = Color(0xFF969CA3)
+private val AuthTextPrimary = MoriviaPrimitives.white
+private val AuthTextSecondary = MoriviaPrimitives.neutral500
 private val AuthPaneBackground = Color.White.copy(alpha = 0.022f)
 private val AuthPaneBorder = Color.White.copy(alpha = 0.07f)
 private val AuthSecondaryButtonBackground = Color.White.copy(alpha = 0.05f)
@@ -174,8 +176,11 @@ fun AuthQrSignInScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color.Black)
-            .authGradientBackground()
+            .background(MoriviaTheme.colors.Background)
+            .authGradientBackground(
+                glow = MoriviaTheme.palette.accentGradient,
+                base = MoriviaTheme.colors.Background
+            )
     ) {
         Row(
             modifier = Modifier
@@ -303,7 +308,7 @@ private fun AuthQrBrandPanel(
             Text(
                 text = fullAccount.email,
                 style = MaterialTheme.typography.titleMedium,
-                color = Color(0xFF7CFF9B)
+                color = MoriviaTheme.colors.Success
             )
             Spacer(modifier = Modifier.height(6.dp))
             Text(
@@ -384,9 +389,9 @@ private fun AuthQrLoginPane(
                     modifier = if (focusMainAction) Modifier.focusRequester(initialFocusRequester) else Modifier,
                     colors = ButtonDefaults.colors(
                         containerColor = AuthSecondaryButtonBackground,
-                        focusedContainerColor = Color.White,
+                        focusedContainerColor = MoriviaTheme.colors.Secondary,
                         contentColor = AuthTextPrimary,
-                        focusedContentColor = Color.Black,
+                        focusedContentColor = MoriviaTheme.colors.OnSecondary,
                         disabledContainerColor = AuthSecondaryButtonBackground.copy(alpha = 0.45f)
                     ),
                     border = ButtonDefaults.border(
@@ -414,9 +419,9 @@ private fun AuthQrLoginPane(
                 },
                 colors = ButtonDefaults.colors(
                     containerColor = AuthSecondaryButtonBackground,
-                    focusedContainerColor = Color.White,
+                    focusedContainerColor = MoriviaTheme.colors.Secondary,
                     contentColor = AuthTextPrimary,
-                    focusedContentColor = Color.Black
+                    focusedContentColor = MoriviaTheme.colors.OnSecondary
                 ),
                 border = ButtonDefaults.border(
                     border = androidx.tv.material3.Border(
@@ -478,10 +483,10 @@ private fun AuthEmailLoginForm(
             enabled = canSignIn,
             modifier = Modifier.fillMaxWidth(),
             colors = ButtonDefaults.colors(
-                containerColor = Color.White,
-                focusedContainerColor = Color.White,
-                contentColor = Color.Black,
-                focusedContentColor = Color.Black,
+                containerColor = MoriviaTheme.colors.Secondary,
+                focusedContainerColor = MoriviaTheme.colors.Secondary,
+                contentColor = MoriviaTheme.colors.OnSecondary,
+                focusedContentColor = MoriviaTheme.colors.OnSecondary,
                 disabledContainerColor = Color.White.copy(alpha = 0.12f),
                 disabledContentColor = AuthTextPrimary.copy(alpha = 0.58f)
             ),
@@ -508,8 +513,8 @@ private fun AuthEmailLoginForm(
         uiState.error?.takeIf { it.isNotBlank() }?.let { error ->
             StatusPill(
                 text = error,
-                containerColor = Color(0x33C62828),
-                contentColor = Color(0xFFFF6E6E)
+                containerColor = MoriviaTheme.colors.Error.copy(alpha = 0.2f),
+                contentColor = MoriviaTheme.colors.Error
             )
         }
     }
@@ -562,8 +567,8 @@ private fun AuthQrCodeBlock(
         if (uiState.error != null) {
             StatusPill(
                 text = statusText,
-                containerColor = Color(0x33C62828),
-                contentColor = Color(0xFFFF6E6E)
+                containerColor = MoriviaTheme.colors.Error.copy(alpha = 0.2f),
+                contentColor = MoriviaTheme.colors.Error
             )
         } else {
             Text(
@@ -818,7 +823,12 @@ private fun AccountStatItem(
     }
 }
 
-private fun Modifier.authGradientBackground(): Modifier = drawWithCache {
+// Design guess: the theme's accent gradient glows softly from the top-left corner
+// and fades into the theme background, instead of Nuvio's fixed purple.
+private fun Modifier.authGradientBackground(glow: List<Color>, base: Color): Modifier = drawWithCache {
+    val first = glow.first()
+    val second = glow.getOrElse(1) { first }
+    val last = glow.last()
     val angleRadians = 122.0 * PI / 180.0
     val directionX = sin(angleRadians).toFloat()
     val directionY = (-cos(angleRadians)).toFloat()
@@ -834,14 +844,11 @@ private fun Modifier.authGradientBackground(): Modifier = drawWithCache {
     )
     val brush = Brush.linearGradient(
         colorStops = arrayOf(
-            0f to Color(0xFF21113B),
-            0.14f to Color(0xFF21113B),
-            0.26f to Color(0xFF1A0E2F),
-            0.36f to Color(0xFF130A23),
-            0.48f to Color(0xFF0A060F),
-            0.60f to Color(0xFF050408),
-            0.70f to Color.Black,
-            1f to Color.Black
+            0f to first.copy(alpha = 0.30f).compositeOver(base),
+            0.18f to second.copy(alpha = 0.20f).compositeOver(base),
+            0.36f to last.copy(alpha = 0.10f).compositeOver(base),
+            0.60f to base,
+            1f to base
         ),
         start = start,
         end = end
