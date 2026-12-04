@@ -968,7 +968,6 @@
     <string name="profile_addons">dodatke</string>
     <string name="profile_plugins">vtičnike</string>
 	<string name="profile_choose_avatar">Izberite avatar</string>
-	<string name="profile_custom_avatar_web_panel_note">Naslove URL za avatarje po meri lahko konfigurirate v spletni nadzorni plošči Nuvio.</string>																														   
     <string name="profile_avatar_none_selected">Ni izbranega avatarja</string>
     <string name="profile_avatar_focus_hint">Označite avatar za prikaz imena</string>
     <string name="profile_avatar_category_all">Vse</string>

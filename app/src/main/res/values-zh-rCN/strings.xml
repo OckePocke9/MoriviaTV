@@ -1148,7 +1148,7 @@
     <string name="debrid_disconnect">断开连接</string>
     <string name="debrid_device_auth_connected">%1$s 已在此设备上连接。</string>
     <string name="debrid_device_auth_starting">正在启动安全登录…</string>
-    <string name="debrid_device_auth_instructions">扫描 QR 码并输入此代码以批准 Nuvio。</string>
+    <string name="debrid_device_auth_instructions">扫描 QR 码并输入此代码以批准 Morivia。</string>
     <string name="debrid_device_auth_code_copied">代码已复制。</string>
     <string name="debrid_device_auth_waiting">正在等待批准…</string>
     <string name="debrid_device_auth_failed">无法启动登录。</string>
@@ -1452,11 +1452,9 @@
     <string name="profile_addons">扩展</string>
     <string name="profile_plugins">插件</string>
     <string name="profile_choose_avatar">选择头像</string>
-    <string name="profile_custom_avatar_web_panel_note">自定义头像网址可从 Nuvio 网页面板配置。</string>
     <string name="profile_editor_tab_avatar">头像</string>
     <string name="profile_editor_tab_background">背景</string>
     <string name="profile_choose_background">选择个人资料背景</string>
-    <string name="profile_background_member_note">自定义背景网址可从 Nuvio 网页面板配置。</string>
     <string name="profile_background_normal">普通</string>
     <string name="profile_background_custom">自定义</string>
     <string name="profile_avatar_none_selected">未选择头像</string>
@@ -1524,7 +1522,6 @@
     <string name="profile_pin_overlay_set_support">打开此个人资料前将需要此 PIN。</string>
     <string name="profile_pin_overlay_confirm_support">重新输入相同的 4 位数字以完成设置。</string>
     <string name="profile_pin_overlay_mismatch">PIN 码不匹配。请重新输入新的 PIN。</string>
-    <string name="profile_pin_overlay_forgot_hint">忘记 PIN？请从 nuvio 网站上的 Nuvio 账户重置。</string>
     <string name="profile_pin_overlay_back_hint">按返回键取消</string>
 
 

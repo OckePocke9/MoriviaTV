@@ -1238,7 +1238,7 @@
     <string name="debrid_disconnect">Loskoppelen</string>
     <string name="debrid_device_auth_connected">%1$s is verbonden op dit apparaat.</string>
     <string name="debrid_device_auth_starting">Beveiligde aanmelding starten...</string>
-    <string name="debrid_device_auth_instructions">Scan de QR-code en voer deze code in om Nuvio goed te keuren.</string>
+    <string name="debrid_device_auth_instructions">Scan de QR-code en voer deze code in om Morivia goed te keuren.</string>
     <string name="debrid_device_auth_code_copied">Code gekopieerd.</string>
     <string name="debrid_device_auth_waiting">Wachten op goedkeuring...</string>
     <string name="debrid_device_auth_failed">Kon de aanmelding niet starten.</string>
@@ -1548,11 +1548,9 @@
     <string name="profile_addons">add-ons</string>
     <string name="profile_plugins">plug-ins</string>
     <string name="profile_choose_avatar">Avatar kiezen</string>
-    <string name="profile_custom_avatar_web_panel_note">Eigen avatar-URL\'s kunnen worden ingesteld via het Nuvio-webpaneel.</string>
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Achtergrond</string>
     <string name="profile_choose_background">Profielachtergrond kiezen</string>
-    <string name="profile_background_member_note">Eigen achtergrond-URL\'s kunnen worden ingesteld via het Nuvio-webpaneel.</string>
     <string name="profile_background_normal">Normaal</string>
     <string name="profile_background_custom">Aangepast</string>
     <string name="profile_avatar_none_selected">Geen avatar geselecteerd</string>
@@ -1620,7 +1618,6 @@
     <string name="profile_pin_overlay_set_support">Deze pincode is vereist voordat dit profiel wordt geopend.</string>
     <string name="profile_pin_overlay_confirm_support">Voer dezelfde 4 cijfers nogmaals in om het instellen te voltooien.</string>
     <string name="profile_pin_overlay_mismatch">De pincodes kwamen niet overeen. Voer opnieuw een nieuwe pincode in.</string>
-    <string name="profile_pin_overlay_forgot_hint">Pincode vergeten? Stel deze opnieuw in via je Nuvio-account op de Nuvio-website.</string>
     <string name="profile_pin_overlay_back_hint">Druk op terug om te annuleren</string>
 
 

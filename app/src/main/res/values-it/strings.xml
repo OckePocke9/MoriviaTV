@@ -1062,7 +1062,7 @@
 <string name="debrid_disconnect">Scollega</string>
 <string name="debrid_device_auth_connected">%1$s è collegato su questo dispositivo.</string>
 <string name="debrid_device_auth_starting">Avvio accesso sicuro...</string>
-<string name="debrid_device_auth_instructions">Scansiona il QR e inserisci questo codice per autorizzare Nuvio.</string>
+<string name="debrid_device_auth_instructions">Scansiona il QR e inserisci questo codice per autorizzare Morivia.</string>
 <string name="debrid_device_auth_code_copied">Codice copiato.</string>
 <string name="debrid_device_auth_waiting">In attesa di autorizzazione...</string>
 <string name="debrid_device_auth_failed">Impossibile avviare l\'accesso.</string>
@@ -1366,11 +1366,9 @@
 <string name="profile_addons">addon</string>
 <string name="profile_plugins">plugin</string>
 <string name="profile_choose_avatar">Scegli Avatar</string>
-<string name="profile_custom_avatar_web_panel_note">Gli URL degli avatar personalizzati possono essere configurati dal pannello web di Nuvio.</string>
 <string name="profile_editor_tab_avatar">Avatar</string>
 <string name="profile_editor_tab_background">Sfondo</string>
 <string name="profile_choose_background">Scegli sfondo profilo</string>
-<string name="profile_background_member_note">Gli URL personalizzati per lo sfondo possono essere configurati dal pannello web di Nuvio.</string>
 <string name="profile_background_normal">Normale</string>
 <string name="profile_background_custom">Personalizzato</string>
 <string name="profile_avatar_none_selected">Nessun avatar selezionato</string>
@@ -1438,7 +1436,6 @@
 <string name="profile_pin_overlay_set_support">Questo PIN sarà richiesto prima di aprire questo profilo.</string>
 <string name="profile_pin_overlay_confirm_support">Reinserisci le stesse 4 cifre per completare l\'impostazione.</string>
 <string name="profile_pin_overlay_mismatch">I PIN non coincidono. Inserisci di nuovo un nuovo PIN.</string>
-<string name="profile_pin_overlay_forgot_hint">PIN dimenticato? Reimpostalo dall\'account Nuvio sul sito.</string>
 <string name="profile_pin_overlay_back_hint">Premi indietro per annullare</string>
 
 

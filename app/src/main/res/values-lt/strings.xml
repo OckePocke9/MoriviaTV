@@ -1773,7 +1773,7 @@
     <string name="debrid_disconnect">Atjungti</string>
     <string name="debrid_device_auth_connected">%1$s prijungta šiame įrenginyje.</string>
     <string name="debrid_device_auth_starting">Pradedamas saugus prisijungimas...</string>
-    <string name="debrid_device_auth_instructions">Nuskaitykite QR kodą ir įveskite šį kodą, kad patvirtintumėte „Nuvio“.</string>
+    <string name="debrid_device_auth_instructions">Nuskaitykite QR kodą ir įveskite šį kodą, kad patvirtintumėte „Morivia“.</string>
     <string name="debrid_device_auth_code_copied">Kodas nukopijuotas.</string>
     <string name="debrid_device_auth_waiting">Laukiama patvirtinimo...</string>
     <string name="debrid_device_auth_failed">Nepavyko pradėti prisijungimo.</string>
@@ -1950,11 +1950,9 @@
     <string name="debug_generate_library_button">Generuoti</string>
     <string name="debug_generating_library">Generuojama\u2026</string>
     <string name="profile_edit_header">Redaguoti profilį</string>
-    <string name="profile_custom_avatar_web_panel_note">Savo avataro URL galite nustatyti Nuvio žiniatinklio skydelyje.</string>
     <string name="profile_editor_tab_avatar">Avataras</string>
     <string name="profile_editor_tab_background">Fonas</string>
     <string name="profile_choose_background">Pasirinkite profilio foną</string>
-    <string name="profile_background_member_note">Savo fono URL galite nustatyti Nuvio žiniatinklio skydelyje.</string>
     <string name="profile_background_normal">Įprastas</string>
     <string name="profile_background_custom">Pasirinktinis</string>
     <string name="profile_avatar_category_supporter">Rėmėjas</string>
@@ -2011,7 +2009,6 @@
     <string name="profile_pin_overlay_set_support">Šio PIN kodo reikės atidarant profilį.</string>
     <string name="profile_pin_overlay_confirm_support">Dar kartą įveskite tuos pačius 4 skaitmenis.</string>
     <string name="profile_pin_overlay_mismatch">PIN kodai nesutapo. Dar kartą įveskite naują PIN kodą.</string>
-    <string name="profile_pin_overlay_forgot_hint">Pamiršote PIN kodą? Atkurkite jį savo Nuvio paskyroje Nuvio svetainėje.</string>
     <string name="profile_pin_overlay_back_hint">Paspauskite „Atgal“, kad atšauktumėte</string>
     <string name="essential_addon_setup_title">Nustatykite priedus</string>
     <string name="essential_addon_setup_subtitle">Įdiekite vieną priedą, kad galėtumėte žiūrėti. Daugiau priedų vėliau galėsite pridėti skiltyje „Priedai“.</string>
